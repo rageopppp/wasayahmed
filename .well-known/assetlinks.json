@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.fwstudio786.twa",
+        "sha256_cert_fingerprints": ["90:1D:EB:CB:1F:50:AE:0F:FD:80:D0:6D:65:48:1A:8D:91:29:6F:DF:51:DC:A4:DF:2B:0F:CF:14:BB:45:DF:C9"]
+      }
+    }]
