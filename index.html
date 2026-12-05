@@ -8,7 +8,11 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <meta property="og:title" content="Wasay Ahmed | Video Editor">
 <meta property="og:description" content="Reels, long-form videos and thumbnails, edited in Premiere Pro.">
-<meta property="og:image" content="og.jpg">
+<meta property="og:image" content="https://rageopppp.github.io/wasayahmed/og.jpg">
+<meta property="og:url" content="https://rageopppp.github.io/wasayahmed/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rageopppp.github.io/wasayahmed/">
 <meta name="theme-color" content="#0b0e13">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -511,6 +515,82 @@ html { background: var(--bg); }
   html { transition: none; }
   .grade-wash::after { animation: none; }
 }
+
+/* ---------- about ---------- */
+.about-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+.about-card { position: relative; aspect-ratio: 4 / 5; border-radius: 26px; overflow: hidden; border: 1px solid var(--line);
+  background: radial-gradient(80% 60% at 20% 15%, color-mix(in srgb, var(--ember) 45%, transparent), transparent 70%),
+              radial-gradient(70% 60% at 90% 95%, color-mix(in srgb, var(--ember-2) 40%, transparent), transparent 70%), var(--panel);
+  display: grid; place-items: center; box-shadow: 0 30px 70px rgb(0 0 0 / .45); }
+.about-card.has-photo { background-size: cover; background-position: center; }
+.about-card.has-photo .about-mark { display: none; }
+
+/* ---------- about card: premium motion ---------- */
+@property --spin { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.about-tilt { perspective: 1100px; }
+.about-card { transform-style: preserve-3d; transition: transform .5s cubic-bezier(.2,.8,.2,1); will-change: transform;
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+.about-card.tilting { transition: transform .08s linear; }
+/* rotating grade ring on the border */
+.about-card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; pointer-events: none; z-index: 3;
+  background: conic-gradient(from var(--spin), transparent 0 55%, var(--ember) 70%, var(--ember-2) 85%, transparent 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
+  animation: ring 6s linear infinite; }
+@keyframes ring { to { --spin: 360deg; } }
+/* monitor scanlines */
+.about-card::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 2; opacity: .35;
+  background: repeating-linear-gradient(0deg, rgb(255 255 255 / .025) 0 1px, transparent 1px 3px); }
+/* spotlight that follows the cursor */
+.about-spot { position: absolute; inset: 0; pointer-events: none; z-index: 1; opacity: 0; transition: opacity .4s;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgb(255 255 255 / .12), transparent 60%); }
+.about-card.tilting .about-spot { opacity: 1; }
+/* the mark floats above the card in 3D */
+.about-mark { position: relative; z-index: 2; width: 60%; height: auto; overflow: visible; transform: translateZ(60px);
+  filter: drop-shadow(0 18px 40px rgb(0 0 0 / .55)); animation: float 6s ease-in-out infinite; }
+@keyframes float { 50% { translate: 0 -8px; } }
+.ab-fill { fill: url(#abGrad); }
+.ab-line { fill: none; stroke: var(--ember); stroke-width: 1.6; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; vector-effect: non-scaling-stroke;
+  filter: drop-shadow(0 0 6px var(--ember)); }
+.about-card.drawn .ab-line { transition: stroke-opacity 1s ease .2s; stroke-opacity: 0; }
+.ab-glint { opacity: 0; }
+.about-card.drawn .ab-glint { opacity: 1; animation: glint 4.5s cubic-bezier(.5,0,.3,1) 1s infinite; }
+@keyframes glint { 0% { transform: translateX(0) skewX(-20deg); } 35%, 100% { transform: translateX(470px) skewX(-20deg); } }
+.about-status, .about-tc, .about-loc { z-index: 4; transform: translateZ(40px); }
+.about-tc { display: inline-flex; align-items: center; gap: 7px; font-variant-numeric: tabular-nums; }
+.about-tc .rec { width: 7px; height: 7px; border-radius: 50%; background: #ff4d4d; box-shadow: 0 0 8px #ff4d4d; animation: blink 1.2s steps(2) infinite; }
+@keyframes blink { 50% { opacity: .2; } }
+.about-loc { position: absolute; right: 16px; bottom: 14px; font: 600 10.5px/1 var(--mono); letter-spacing: .14em; color: rgb(255 255 255 / .45); }
+@media (prefers-reduced-motion: reduce) {
+  .about-card::before, .about-mark, .about-card.drawn .ab-glint, .about-tc .rec { animation: none; }
+  .ab-line { display: none; }
+}
+.about-mark { width: 58%; height: auto; filter: drop-shadow(0 18px 40px rgb(0 0 0 / .5)); }
+.about-status { position: absolute; left: 16px; top: 16px; display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 999px;
+  background: rgb(10 13 18 / .7); backdrop-filter: blur(8px); border: 1px solid rgb(255 255 255 / .1); font-size: 13px; font-weight: 500; }
+.about-status i { width: 8px; height: 8px; border-radius: 50%; background: #3ddc84; box-shadow: 0 0 0 0 rgb(61 220 132 / .6); animation: live 2s infinite; }
+@keyframes live { 70% { box-shadow: 0 0 0 8px rgb(61 220 132 / 0); } 100% { box-shadow: 0 0 0 0 rgb(61 220 132 / 0); } }
+.about-tc { position: absolute; left: 16px; bottom: 14px; font: 600 10.5px/1 var(--mono); letter-spacing: .14em; color: rgb(255 255 255 / .55); }
+.about-copy h2 em { font-style: normal; background: linear-gradient(90deg, var(--ember), var(--ember-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.about-copy .lead + .lead { margin-top: 12px; }
+.about-facts { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.about-facts li { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; }
+.about-facts b { display: block; font: 700 18px/1.1 var(--font-display); letter-spacing: -.01em; }
+.about-facts span { display: block; margin-top: 5px; color: var(--muted); font-size: 13px; }
+.about-cta { justify-content: flex-start; }
+@media (max-width: 860px) { .about-grid { grid-template-columns: 1fr; } .about-card { max-width: 380px; width: 100%; margin-inline: auto; aspect-ratio: 1 / 1; } }
+@media (max-width: 520px) { .about-facts { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .links a[href="#about"], .links #navReviews { display: none; } }
+
+/* ---------- how I work (shown while there are no reviews) ---------- */
+.reviews.steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.step { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 20px; padding: 24px 22px; transition: border-color .3s, transform .25s; }
+.step:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--ember) 45%, transparent); }
+.step-n { display: inline-block; font: 700 13px/1 var(--mono); letter-spacing: .1em; color: var(--on-accent); background: linear-gradient(100deg, var(--ember), var(--ember-2)); padding: 6px 9px; border-radius: 8px; }
+.step h3 { font: 600 19px/1.2 var(--font-display); letter-spacing: -.02em; margin: 16px 0 8px; }
+.step p { margin: 0; color: var(--muted); font-size: 15px; }
+.step:not(:last-child)::after { content: ""; position: absolute; top: 36px; right: -13px; width: 10px; height: 2px; background: var(--line); }
+@media (max-width: 960px) { .reviews.steps { grid-template-columns: 1fr 1fr; } .step::after { display: none; } }
+@media (max-width: 560px) { .reviews.steps { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -538,7 +618,7 @@ html { background: var(--bg); }
 <nav class="nav" id="nav" aria-label="Main">
   <a class="logo" href="#top"><img src="logo.png" alt="WA monogram" width="36" height="28"><span id="brand">Wasay A.</span></a>
   <div class="links">
-    <a href="#services">Services</a><a href="#projects">Projects</a><a href="#reviews">Reviews</a><a href="#pricing" id="navPricing">Pricing</a><a href="#contact">Contact</a>
+    <a href="#services">Services</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#reviews" id="navReviews">Reviews</a><a href="#pricing" id="navPricing">Pricing</a><a href="#contact">Contact</a>
   </div>
   <a class="btn white" href="#contact">Get Started
     <svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11 11 3M5 3h6v6"/></svg></a>
@@ -616,11 +696,52 @@ html { background: var(--bg); }
   </div>
 </section>
 
+
+<section id="about" class="gutter">
+  <div class="wrap about-grid">
+    <div class="about-tilt" id="aboutTilt">
+    <div class="about-card" id="aboutCard" aria-hidden="true">
+      <span class="about-spot"></span>
+      <svg class="about-mark" viewBox="-6 -6 287 217">
+        <defs>
+          <linearGradient id="abGrad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" style="stop-color:var(--ember)"/><stop offset="1" style="stop-color:var(--ember-2)"/></linearGradient>
+          <linearGradient id="abGlint" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+          <clipPath id="abShape"><path fill-rule="evenodd" clip-rule="evenodd" d="M7.0 5.0 L53.0 200.0 L87.2 200.0 L110.0 121.3 L132.8 200.0 L167.0 200.0 L178.1 156.0 L220.7 156.0 L232.0 200.0 L266.0 200.0 L216.0 5.0 L182.0 5.0 L148.9 136.8 L126.0 58.0 L94.0 58.0 L71.6 135.1 L41.0 5.0 Z M199.2 72.1 L214.5 132.0 L184.1 132.0 Z"/></clipPath>
+          <clipPath id="abWipe"><rect id="abWipeR" x="-6" y="-6" width="0" height="217"/></clipPath>
+        </defs>
+        <path class="ab-fill" clip-path="url(#abWipe)" fill-rule="evenodd" d="M7.0 5.0 L53.0 200.0 L87.2 200.0 L110.0 121.3 L132.8 200.0 L167.0 200.0 L178.1 156.0 L220.7 156.0 L232.0 200.0 L266.0 200.0 L216.0 5.0 L182.0 5.0 L148.9 136.8 L126.0 58.0 L94.0 58.0 L71.6 135.1 L41.0 5.0 Z M199.2 72.1 L214.5 132.0 L184.1 132.0 Z"/>
+        <g clip-path="url(#abShape)"><rect class="ab-glint" x="-120" y="-20" width="70" height="250" fill="url(#abGlint)"/></g>
+        <path class="ab-line" pathLength="1" d="M7.0 5.0 L53.0 200.0 L87.2 200.0 L110.0 121.3 L132.8 200.0 L167.0 200.0 L178.1 156.0 L220.7 156.0 L232.0 200.0 L266.0 200.0 L216.0 5.0 L182.0 5.0 L148.9 136.8 L126.0 58.0 L94.0 58.0 L71.6 135.1 L41.0 5.0 Z"/>
+        <path class="ab-line" pathLength="1" d="M199.2 72.1 L214.5 132.0 L184.1 132.0 Z"/>
+      </svg>
+      <span class="about-status"><i></i>Available for new projects</span>
+      <span class="about-tc"><b class="rec"></b>REC <span id="aboutTc">00:00:00:00</span></span>
+      <span class="about-loc">KARACHI · GMT+5</span>
+    </div>
+    </div>
+    <div class="about-copy">
+      <div class="eyebrow">About me</div>
+      <h2>Hi, I'm Wasay. <em>I edit videos people finish.</em></h2>
+      <p class="lead">I'm a freelance video editor based in Karachi, Pakistan, working remotely with creators, coaches and brands. I cut Reels, Shorts and YouTube videos in Premiere Pro, and design the thumbnails that go with them.</p>
+      <p class="lead">You get one editor from first message to final export: me. No hand-offs, no lost notes. I keep the hook tight, the pacing fast and the captions easy to read on a phone, and I send it back ready to post.</p>
+      <ul class="about-facts">
+        <li><b>Premiere Pro</b><span>Main editing tool</span></li>
+        <li><b>48–72h</b><span>Typical turnaround</span></li>
+        <li><b>Remote</b><span>Clients in any time zone</span></li>
+      </ul>
+      <div class="cta about-cta">
+        <a class="btn ember" href="#contact">Work with me</a>
+        <a class="btn ghost" href="#pricing">See pricing</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="reviews" class="gutter">
   <div class="wrap">
-    <div class="eyebrow">Testimonials</div>
-    <h2>Real creators, <em>real results</em></h2>
-    <p class="lead">How founders, educators and brands turn raw footage into high-retention short-form with my edits.</p>
+    <div class="eyebrow" id="rvEyebrow">Testimonials</div>
+    <h2 id="rvTitle">Real creators, <em>real results</em></h2>
+    <p class="lead" id="rvLead">How founders, educators and brands turn raw footage into high-retention short-form with my edits.</p>
     <div class="rv-stats" id="reviewStats"></div>
     <div class="rv-tabs" id="reviewTabs" role="tablist" aria-label="Filter reviews by package"></div>
     <div class="reviews" id="reviewGrid"></div>
@@ -727,11 +848,12 @@ const SITE = {
   city: "Karachi, Pakistan",
   email: "wasayahmed123891@gmail.com",         // shown on the page, and where the contact form delivers messages
   web3formsKey: "",                      // paste your free Web3Forms access key here (web3forms.com) so the contact form delivers straight to your inbox
-  socials: [                             // replace with your real links, delete the ones you don't use
-    { label: "Instagram", url: "https://instagram.com/yourhandle" },
-    { label: "LinkedIn",  url: "https://linkedin.com/in/yourprofile" },
-    { label: "WhatsApp",  url: "https://wa.me/92XXXXXXXXXX" }
+  socials: [                             // add your real links here; buttons only appear for the ones listed
+    // { label: "Instagram", url: "https://instagram.com/yourhandle" },
+    // { label: "LinkedIn",  url: "https://linkedin.com/in/yourprofile" },
+    // { label: "WhatsApp",  url: "https://wa.me/923001234567" }   // country code + number, no + or spaces
   ],
+  photo: "",                             // optional: put a photo of you in the folder (e.g. "me.jpg") and write its name here
   pills: ["Short-form Editing", "Long-form Editing", "Captions & Motion", "Thumbnail Design"],
   ticker: ["Trendy Video Edits", "Real Estate", "Gaming", "Content Creation Edits", "Thumbnail Design"],   // the moving text strip
 
@@ -891,6 +1013,8 @@ $("#mail").textContent = SITE.email;
 })();
 
 $("#mail").href = "mailto:" + SITE.email;
+$("#social").hidden = !SITE.socials.length;
+if (SITE.photo) { const c = $("#aboutCard"); c.classList.add("has-photo"); c.style.backgroundImage = `url("${SITE.photo}")`; }
 $("#social").innerHTML = SITE.socials.map((s) => `<a class="btn ghost" target="_blank" rel="noopener" href="${esc(s.url)}">${esc(s.label)}</a>`).join("");
 $("#pill").innerHTML = SITE.pills.map((p) => `<li>${esc(p)}</li>`).join("");
 
@@ -1001,15 +1125,25 @@ addEventListener("scroll", navPaint, { passive: true }); navPaint();
   const tabsEl = $("#reviewTabs");
   if (!REVIEWS.length) {
     // no real reviews yet: hide the filter tabs, show an honest placeholder
+    // no real reviews yet: show how a project works instead (switches back automatically once REVIEWS has entries)
     if (tabsEl) tabsEl.hidden = true;
-    grid.classList.add("rv-soon-wrap");
-    grid.innerHTML = `
-      <div class="rv-soon">
-        <div class="rv-stars">${starRow(5)}</div>
-        <h3>Client reviews are on the way</h3>
-        <p>I'm collecting words from the creators and brands I'm editing for right now. Loved your edit? Yours could be the first one here.</p>
-        <a class="btn ghost" href="#contact">Work with me</a>
-      </div>`;
+    $("#rvEyebrow").textContent = "How I work";
+    $("#rvTitle").innerHTML = "From raw clips to <em>ready to post</em>";
+    $("#rvLead").textContent = "A simple process, so you always know where your video is and what happens next.";
+    const nr = $("#navReviews"); if (nr) nr.textContent = "Process";
+    const STEPS = [
+      ["01", "Send your footage", "Share a Google Drive or Dropbox link with your clips, plus one or two videos whose style you like."],
+      ["02", "Quick brief", "I confirm the length, style, captions and deadline, and the price, before I start. No surprises."],
+      ["03", "First cut in 48–72h", "You get a full edit with hook, pacing, captions, music and sound cleanup, ready to review on your phone."],
+      ["04", "Revise and post", "Two free revision rounds per reel. Then you get the final 1080p MP4, ready to upload."]
+    ];
+    grid.classList.add("steps");
+    grid.innerHTML = STEPS.map(([n, t, d], k) => `
+      <div class="step" style="--k:${k}">
+        <span class="step-n">${n}</span>
+        <h3>${t}</h3>
+        <p>${d}</p>
+      </div>`).join("");
   } else {
     // tabs
     if (tabsEl) {
@@ -1507,6 +1641,7 @@ paintLbMute();
     top:         ["teal-orange", "Teal & Orange"],
     services:    ["arctic",      "Arctic"],
     projects:    ["neon-noir",   "Neon Noir"],
+    about:       ["arctic",      "Arctic"],
     reviews:     ["golden-hour", "Golden Hour"],
     contact:     ["bleach",      "Bleach Bypass"],
     pricingView: ["teal-orange", "Teal & Orange"]
@@ -1528,6 +1663,48 @@ paintLbMute();
   // pricing is a separate view: re-grade when it opens / closes
   const pv = document.getElementById("pricingView");
   if (pv) new MutationObserver(() => setGrade(pv.hidden ? "top" : "pricingView")).observe(pv, { attributes: true, attributeFilter: ["hidden"] });
+})();
+
+/* ---------- about card: draw-in, tilt, timecode ---------- */
+(() => {
+  const card = document.getElementById("aboutCard"), tilt = document.getElementById("aboutTilt");
+  if (!card || card.classList.contains("has-photo")) return;
+  const lines = [...card.querySelectorAll(".ab-line")], wipe = document.getElementById("abWipeR"), tc = document.getElementById("aboutTc");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const done = () => { lines.forEach((l) => (l.style.strokeDashoffset = 0)); wipe.setAttribute("width", 300); card.classList.add("drawn"); };
+  function draw() {
+    if (reduce) return done();
+    const t0 = performance.now(), D = 2600;
+    (function f(now) {
+      const p = Math.min(1, (now - t0) / D);
+      const d = Math.min(1, p / .6), e = 1 - Math.pow(1 - d, 3);           // outline traces in
+      lines.forEach((l) => (l.style.strokeDashoffset = (1 - e).toFixed(4)));
+      const w = Math.max(0, Math.min(1, (p - .45) / .5));                   // colour wipes in behind it
+      wipe.setAttribute("width", (w * 300).toFixed(1));
+      if (p < 1) requestAnimationFrame(f); else card.classList.add("drawn");
+    })(t0);
+  }
+  new IntersectionObserver((es, io) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); draw(); } }, { threshold: .45 }).observe(card);
+
+  // running timecode (25 fps) while the card is on screen
+  let frames = 0, on = false;
+  new IntersectionObserver((es) => (on = es[0].isIntersecting)).observe(card);
+  setInterval(() => { if (!on || reduce) return; frames += 1;
+    const f = frames % 25, sTot = Math.floor(frames / 25), sec = sTot % 60, min = Math.floor(sTot / 60) % 60, hr = Math.floor(sTot / 3600);
+    tc.textContent = [hr, min, sec, f].map((n) => String(n).padStart(2, "0")).join(":"); }, 40);
+
+  // 3D tilt + spotlight (mouse / pen only)
+  if (reduce) return;
+  tilt.addEventListener("pointermove", (e) => {
+    if (e.pointerType === "touch") return;
+    const r = card.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    card.classList.add("tilting");
+    card.style.setProperty("--ry", ((x - .5) * 16).toFixed(2) + "deg");
+    card.style.setProperty("--rx", ((.5 - y) * 12).toFixed(2) + "deg");
+    card.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
+    card.style.setProperty("--my", (y * 100).toFixed(1) + "%");
+  });
+  tilt.addEventListener("pointerleave", () => { card.classList.remove("tilting"); card.style.setProperty("--rx", "0deg"); card.style.setProperty("--ry", "0deg"); });
 })();
 </script>
 </body>
