@@ -1,0 +1,1534 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wasay Ahmed | Video Editor in Karachi</title>
+<meta name="description" content="Wasay Ahmed is a freelance video editor in Karachi, Pakistan. Reels, long-form videos and thumbnails, edited in Premiere Pro.">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta property="og:title" content="Wasay Ahmed | Video Editor">
+<meta property="og:description" content="Reels, long-form videos and thumbnails, edited in Premiere Pro.">
+<meta property="og:image" content="og.jpg">
+<meta name="theme-color" content="#0b0e13">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js"); setTimeout(function () { if (!window.__fwBuild) { var d = document.documentElement, i = document.getElementById("intro"); d.classList.remove("js"); d.style.overflow = ""; if (i) i.remove(); } }, 6000);</script>
+<style>
+:root {
+  /* COLOR GRADE THEME. --ember = main accent, --ember-2 = second accent.
+     They change as you scroll: see the GRADES block at the end of the styles. */
+  --bg: #0b0e13;
+  --panel: #121720;
+  --line: #232b38;
+  --fg: #edf0f4;
+  --muted: #95a0b0;
+  --ember: #19c2b5;
+  --ember-2: #ff7a3d;
+  --on-accent: #061413;
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "DM Sans", "Segoe UI", system-ui, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.6 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--ember-2); outline-offset: 3px; }
+.gutter { padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 1160px; margin: 0 auto; }
+
+/* ---------- hero ---------- */
+.hero { position: relative; isolation: isolate; padding-top: 84px; padding-bottom: 56px; overflow: hidden; }
+.hero::before {
+  content: ""; position: absolute; z-index: -2; left: -12%; top: -22%; width: 62vw; height: 62vw; max-width: 760px; max-height: 760px;
+  background: radial-gradient(circle at 40% 40%, color-mix(in srgb, var(--ember) 70%, transparent), color-mix(in srgb, var(--ember) 25%, transparent) 38%, transparent 68%);
+  filter: blur(18px);
+}
+.hero .hero-copy::before { content: ""; position: absolute; z-index: -2; right: -14%; top: 10%; width: 52vw; height: 52vw; max-width: 640px; max-height: 640px;
+  background: radial-gradient(circle at 60% 50%, color-mix(in srgb, var(--ember-2) 55%, transparent), color-mix(in srgb, var(--ember-2) 18%, transparent) 40%, transparent 68%);
+  filter: blur(24px); pointer-events: none; }
+.hero::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: repeating-linear-gradient(90deg, rgb(255 255 255 / .018) 0 2px, transparent 2px 22px);
+  mask-image: linear-gradient(#000, transparent 85%);
+}
+#stars { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; opacity: .8; }
+
+/* fixed nav: stays on screen for the whole page */
+.nav { position: fixed; z-index: 60; top: calc(14px + env(safe-area-inset-top, 0px)); left: 0; right: 0; margin-inline: auto; width: min(1100px, calc(100% - 32px));
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 12px 10px 20px; border-radius: 999px;
+  background: rgb(14 18 24 / .62); backdrop-filter: blur(14px); border: 1px solid rgb(255 255 255 / .06); transition: background .3s, box-shadow .3s; }
+.nav.scrolled { background: rgb(10 13 18 / .9); box-shadow: 0 10px 40px rgb(0 0 0 / .5); }
+.logo { display: inline-flex; align-items: center; gap: 10px; font: 700 20px/1 var(--font-display); letter-spacing: -.02em; }
+.logo img { height: 28px; width: auto; display: block; flex: none; }
+.links { display: flex; gap: 28px; color: var(--muted); font-size: 15px; }
+.links a:hover, .links a.on { color: var(--fg); }
+.btn { display: inline-flex; align-items: center; gap: 10px; border-radius: 999px; padding: 11px 20px; font-weight: 500; font-size: 15px; border: 1px solid transparent; transition: transform .15s, filter .15s, background .15s; white-space: nowrap; cursor: pointer; font-family: inherit; }
+.btn:hover { transform: translateY(-1px); }
+.btn.white { background: #fff; color: #0b0e13; }
+.btn.ember { background: linear-gradient(100deg, var(--ember), var(--ember-2)); color: var(--on-accent); font-weight: 700; box-shadow: 0 8px 26px color-mix(in srgb, var(--ember) 30%, transparent), inset 0 1px 0 rgb(255 255 255 / .35); }
+.btn.ghost { border-color: color-mix(in srgb, var(--ember-2) 50%, transparent); background: color-mix(in srgb, var(--ember) 8%, transparent); color: var(--fg); }
+.btn.ghost:hover { background: color-mix(in srgb, var(--ember) 16%, transparent); }
+.arrow { width: 14px; height: 14px; }
+
+.hero-copy { text-align: center; padding-top: clamp(40px, 7vw, 84px); max-width: 880px; margin: 0 auto; }
+.badge { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: rgb(255 255 255 / .06); border: 1px solid rgb(255 255 255 / .08); color: var(--ember-2); }
+h1 { font: 600 clamp(38px, 6.6vw, 76px)/1.04 var(--font-display); letter-spacing: -.035em; margin: 26px 0 0; text-wrap: balance; }
+h1 em { font-style: normal; background: linear-gradient(90deg, var(--ember), var(--ember-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.sub { color: var(--muted); font-size: clamp(16px, 1.6vw, 19px); max-width: 640px; margin: 22px auto 0; text-wrap: pretty; }
+.cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 30px; }
+
+/* ---------- animated text strip ---------- */
+.ticker { position: relative; margin: 40px calc(50% - 50vw) 0; overflow: hidden; padding-block: 7px;
+  background: linear-gradient(90deg, var(--ember), var(--ember-2) 50%, var(--ember));
+  box-shadow: 0 0 60px color-mix(in srgb, var(--ember) 35%, transparent), inset 0 1px 0 rgb(255 255 255 / .35), inset 0 -1px 0 rgb(0 0 0 / .25); }
+.ticker::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(105deg, transparent 38%, rgb(255 255 255 / .38) 50%, transparent 62%); background-size: 260% 100%; background-position: 130% 0; animation: sheen 5.5s ease-in-out infinite; }
+.tick-track { display: flex; width: max-content; animation: tick 40s linear infinite; }
+.tick-group { display: flex; align-items: center; flex: none; }
+.tick-group .w { display: inline-block; padding-inline: 4px; color: var(--on-accent); text-transform: uppercase; white-space: nowrap;
+  font: 700 clamp(13px, 1.5vw, 17px)/1.2 var(--font-display); letter-spacing: -.01em;
+  animation: pop 4.6s ease-in-out infinite; animation-delay: calc(var(--k) * .45s); }
+.tick-group .st { flex: none; margin-inline: clamp(14px, 2vw, 24px); color: #fff; font-size: clamp(12px, 1.4vw, 16px); animation: twirl 6s linear infinite; text-shadow: 0 0 14px rgb(255 255 255 / .7); }
+@keyframes tick { to { transform: translateX(-50%); } }
+@keyframes sheen { 0% { background-position: 130% 0; } 55%, 100% { background-position: -60% 0; } }
+@keyframes pop {
+  0%, 62%, 100% { transform: none; color: var(--on-accent); text-shadow: none; }
+  72% { transform: translateY(-2px) scale(1.08); color: #fff; text-shadow: 0 3px 0 var(--on-accent), 0 0 22px rgb(255 255 255 / .75); }
+  84% { transform: translateY(1px) scale(.99); color: #fff; text-shadow: 0 2px 0 var(--on-accent); }
+}
+@keyframes twirl { to { transform: rotate(360deg); } }
+
+/* ---------- video cards ---------- */
+.reel {
+  position: relative; display: block; flex: none; padding: 0; margin: 0; cursor: pointer; text-align: left; color: #fff; font: inherit;
+  aspect-ratio: 9 / 16; border-radius: 22px; overflow: hidden; background: #10151c; border: 1px solid rgb(255 255 255 / .1);
+  box-shadow: 0 24px 50px rgb(0 0 0 / .55);
+  transition: transform .45s cubic-bezier(.2,.8,.2,1), scale .35s cubic-bezier(.2,.8,.2,1), opacity .35s ease, filter .35s;
+}
+.reel.wide { aspect-ratio: 16 / 9; border-radius: 18px; }
+.reel .art { position: absolute; inset: 0; }
+.reel .clip { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; background: #000; opacity: 0; transition: opacity .4s; }
+.reel.ready .clip { opacity: 1; }
+.reel .cap { position: absolute; z-index: 2; left: 12px; right: 12px; bottom: 12px; font-size: 13px; font-weight: 500; text-shadow: 0 1px 8px rgb(0 0 0 / .8); }
+.reel::after { content: ""; position: absolute; z-index: 1; inset: auto 0 0 0; height: 40%; background: linear-gradient(transparent, rgb(0 0 0 / .45)); pointer-events: none; }
+.reel .play { position: absolute; z-index: 1; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 54px; height: 54px; border-radius: 50%; background: rgb(255 255 255 / .18); backdrop-filter: blur(6px); border: 1px solid rgb(255 255 255 / .35); }
+.reel .play::after { content: ""; position: absolute; left: 21px; top: 17px; border-left: 14px solid #fff; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+.reel.ready .play, .reel.nofile .play { display: none; }
+.reel .snd, .reel .full { position: absolute; z-index: 3; bottom: 10px; width: 34px; height: 34px; border-radius: 50%; background: rgb(0 0 0 / .55); backdrop-filter: blur(6px); border: 1px solid rgb(255 255 255 / .25); display: grid; place-items: center; transition: opacity .25s, background .25s, transform .15s; }
+.reel .snd { right: 10px; cursor: pointer; }
+.reel .snd:hover { transform: scale(1.1); }
+.reel .full { left: 10px; opacity: 0; pointer-events: none; }
+.reel:hover .full, .reel:focus-visible .full, .reel.focus .full { opacity: 1; }
+.reel.nofile .snd, .reel.nofile .full { display: none; }
+.reel .snd svg, .reel .full svg { width: 17px; height: 17px; }
+.reel .snd .on { display: none; }
+.reel.sound .snd { background: var(--ember); border-color: transparent; }
+.reel.sound .snd .on { display: block; }
+.reel.sound .snd .off { display: none; }
+.hint { position: fixed; z-index: 50; left: 50%; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); background: rgb(14 18 24 / .92); border: 1px solid rgb(255 255 255 / .12); backdrop-filter: blur(10px); color: var(--fg); padding: 10px 18px; border-radius: 999px; font-size: 14px; max-width: calc(100vw - 32px); text-align: center; transition: opacity .4s; }
+.hint.gone { opacity: 0; pointer-events: none; }
+
+/* ---------- rotating ring (short-form) ---------- */
+.ring { touch-action: pan-y; --w: clamp(120px, 14vw, 200px); --R: 600px; position: relative; margin-top: 40px; height: calc(var(--w) * 16 / 9 + 70px); }
+.ring-spin { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform-style: preserve-3d; }
+.ring .reel { position: absolute; width: var(--w); left: calc(var(--w) / -2); top: calc(var(--w) * -.889); backface-visibility: hidden;
+  transform: rotateY(calc(var(--i) * 360deg / var(--n))) translateZ(calc(var(--R) + var(--lift, 0px))); }
+.ring .reel.focus { --lift: 110px; scale: 1.14; filter: brightness(1.12); }
+.ring.has-focus .reel:not(.focus) { opacity: .5; }
+.pill { display: flex; justify-content: center; margin-top: 26px; }
+.pill ul { list-style: none; margin: 0; padding: 12px 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; border-radius: 999px; background: rgb(14 18 24 / .75); border: 1px solid rgb(255 255 255 / .08); font-size: 14px; color: #dfe4ea; }
+.pill li { display: inline-flex; align-items: center; gap: 22px; }
+.pill li + li::before { content: ""; width: 7px; height: 7px; background: var(--ember); transform: rotate(45deg); }
+
+/* ---------- sections ---------- */
+section { padding-block: clamp(64px, 9vw, 110px); }
+.eyebrow { color: var(--ember-2); font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+h2 { font: 600 clamp(30px, 4.4vw, 48px)/1.1 var(--font-display); letter-spacing: -.03em; margin: 12px 0 0; text-wrap: balance; max-width: 720px; }
+.lead { color: var(--muted); max-width: 600px; margin-top: 14px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 40px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 20px; padding: 26px; }
+.card h3 { font: 600 21px/1.2 var(--font-display); margin: 0 0 8px; letter-spacing: -.02em; }
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+.ico { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: color-mix(in srgb, var(--ember) 12%, transparent); color: var(--ember-2); margin-bottom: 18px; }
+.ico svg { width: 20px; height: 20px; }
+
+.group { margin-top: 52px; }
+.group-head { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.group-head h3 { font: 600 clamp(22px, 3vw, 28px)/1.2 var(--font-display); letter-spacing: -.02em; margin: 0; }
+.group-head span { color: var(--muted); font-size: 14px; }
+.works { display: grid; gap: 16px; margin-top: 24px; }
+.works.shorts { grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr)); }
+.works.longs { grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.works .reel { width: 100%; box-shadow: none; border-radius: 18px; }
+.works .reel:hover, .works .reel:focus-visible { scale: 1.06; z-index: 3; filter: brightness(1.12); }
+.works:has(.reel:hover) .reel:not(:hover) { scale: .92; opacity: .6; }
+
+.reel[hidden] { display: none; }
+.works.collapsed { display: flex; flex-wrap: wrap; justify-content: center; }
+.works.collapsed.shorts .reel { width: min(100%, 210px); }
+.works.collapsed.longs .reel { width: min(100%, 360px); }
+@media (max-width: 560px) { .works.collapsed.shorts .reel { width: calc(50% - 8px); } }
+.showall { display: flex; justify-content: center; margin-top: 26px; }
+.showall .btn { padding: 13px 30px; min-width: min(100%, 320px); justify-content: center; font-size: 16px; }
+
+.contact-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(32px, 5vw, 64px); align-items: start; }
+.contact-copy .lead { margin-top: 14px; }
+.mail { display: inline-block; margin-top: 26px; font: 600 clamp(20px, 2.6vw, 28px)/1.2 var(--font-display); letter-spacing: -.02em; border-bottom: 2px solid var(--ember); padding-bottom: 4px; overflow-wrap: anywhere; }
+.social { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+.compose { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: 0 30px 60px rgb(0 0 0 / .4); }
+.compose-head { display: flex; justify-content: space-between; align-items: center; padding: 12px 18px; background: #18202b; border-bottom: 1px solid var(--line); font: 600 14px/1 var(--font-body); color: #dfe4ea; }
+.compose-head i { width: 10px; height: 10px; border-radius: 50%; background: var(--ember); box-shadow: 0 0 12px var(--ember); }
+.compose .row { display: flex; align-items: center; gap: 12px; padding: 0 18px; border-bottom: 1px solid var(--line); }
+.compose .row span { flex: none; width: 58px; color: var(--muted); font-size: 14px; }
+.compose input[type=text], .compose input[type=email], .compose textarea { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--fg); font: 400 15px/1.5 var(--font-body); padding: 14px 0; }
+.compose textarea { display: block; padding: 16px 18px; resize: vertical; min-height: 150px; }
+.compose input::placeholder, .compose textarea::placeholder { color: #5f6b7a; }
+.compose .row:focus-within { background: color-mix(in srgb, var(--ember) 5%, transparent); }
+.compose textarea:focus { background: color-mix(in srgb, var(--ember) 5%, transparent); }
+.compose .invalid { box-shadow: inset 3px 0 0 var(--ember); }
+.honey { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.compose-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px 18px; border-top: 1px solid var(--line); }
+.compose-foot .btn { padding: 11px 24px; }
+.compose-note { flex: 1 1 180px; font-size: 14px; color: var(--muted); }
+.compose-note.ok { color: #9be39b; }
+.compose-note.bad { color: #ff9a7a; }
+.compose.sent .compose-foot #cSend { opacity: .6; pointer-events: none; }
+@media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }
+footer { padding-block: 30px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; text-align: center; }
+
+.pricing .top { padding-top: clamp(120px, 14vw, 160px); text-align: center; }
+.pricing .eyebrow { color: var(--ember-2); font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.pricing h1 { font: 600 clamp(36px, 6vw, 64px)/1.06 var(--font-display); letter-spacing: -.035em; margin: 12px auto 0; text-wrap: balance; max-width: 760px; }
+.pricing h1 em { font-style: normal; background: linear-gradient(90deg, var(--ember), var(--ember-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.pricing .lead { color: var(--muted); max-width: 560px; margin: 18px auto 0; text-wrap: pretty; }
+
+
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 44px; }
+.plan { position: relative; display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 22px; padding: 28px 26px; transition: transform .25s, border-color .25s; }
+.plan:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--ember-2) 45%, transparent); }
+.plan.hot { border-color: color-mix(in srgb, var(--ember-2) 60%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--ember) 10%, transparent), var(--panel) 55%); }
+.plan .tag { position: absolute; top: -12px; right: 22px; background: linear-gradient(100deg, var(--ember), var(--ember-2)); color: var(--on-accent); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; }
+.pricing .plan h2 { font: 600 22px/1.2 var(--font-display); letter-spacing: -.02em; margin: 0; }
+.price { margin-top: 18px; font: 700 clamp(30px, 3.4vw, 40px)/1.05 var(--font-display); letter-spacing: -.03em; }
+.price small { display: block; margin-top: 8px; font: 400 14px/1.4 var(--font-body); letter-spacing: 0; color: var(--muted); }
+.plan ul { list-style: none; margin: 22px 0 26px; padding: 0; display: grid; gap: 11px; color: #dfe4ea; font-size: 15px; flex: 1; }
+.plan li { display: flex; gap: 10px; }
+.plan li::before { content: ""; flex: none; width: 7px; height: 7px; margin-top: 9px; background: var(--ember); transform: rotate(45deg); }
+.plan .btn { width: 100%; justify-content: center; }
+.plan.hot { transform: translateY(-10px); box-shadow: 0 30px 70px color-mix(in srgb, var(--ember) 16%, transparent); }
+.plan.hot:hover { transform: translateY(-14px); }
+.plan.wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) auto; align-items: center; gap: 12px 32px; }
+.plan.wide ul { margin: 0; }
+.plan.wide .btn { width: auto; min-width: 190px; }
+@media (max-width: 960px) {
+  .plans { grid-template-columns: 1fr; max-width: 460px; margin-inline: auto; }
+  .plan.hot { order: -1; transform: none; }
+  .plan.hot:hover { transform: translateY(-4px); }
+  .plan.wide { display: flex; }
+}
+.fine { text-align: center; color: var(--muted); font-size: 14px; margin: -30px auto 0; padding-bottom: 70px; max-width: 560px; }
+.plans.swap .plan { animation: rise .45s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--k) * 60ms); }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+
+.pricing { position: relative; isolation: isolate; overflow: hidden; }
+.pricing::before { content: ""; position: absolute; z-index: -1; left: -12%; top: -18%; width: 62vw; height: 62vw; max-width: 760px; max-height: 760px;
+  background: radial-gradient(circle at 40% 40%, color-mix(in srgb, var(--ember) 80%, transparent), color-mix(in srgb, var(--ember) 35%, transparent) 38%, transparent 68%); filter: blur(18px); pointer-events: none; }
+.pricing[hidden], #homeView[hidden] { display: none; }
+.view-in { animation: viewin .25s ease both; }
+@keyframes viewin { from { opacity: 0; transform: translateY(6px); } }
+
+/* ---------- pricing: section headings ---------- */
+.prc-head { text-align: center; margin: clamp(56px, 7vw, 84px) auto 0; max-width: 620px; }
+.prc-head h3 { font: 600 clamp(24px, 3.4vw, 34px)/1.1 var(--font-display); letter-spacing: -.025em; margin: 0; text-wrap: balance; }
+.prc-head p { color: var(--muted); margin: 12px auto 0; text-wrap: pretty; }
+
+/* ---------- pricing: volume bundle table ---------- */
+.bun-wrap { margin-top: 30px; overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 22px; }
+.bun-table { width: 100%; min-width: 560px; border-collapse: separate; border-spacing: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; }
+.bun-table th, .bun-table td { padding: 16px 18px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.bun-table thead th { font: 600 15px/1.2 var(--font-display); letter-spacing: -.01em; color: var(--fg); background: rgb(255 255 255 / .03); white-space: nowrap; }
+.bun-table thead th:first-child { color: var(--muted); font-weight: 500; }
+.bun-table tbody tr:last-child th, .bun-table tbody tr:last-child td { border-bottom: 0; }
+.bun-pack { display: flex; flex-direction: column; gap: 3px; min-width: 150px; }
+.bun-name { font: 600 17px/1.1 var(--font-display); letter-spacing: -.01em; }
+.bun-reels { color: var(--muted); font-size: 13px; }
+.bun-note { color: var(--muted); font-size: 12px; }
+.bun-note.on { color: var(--ember-2); font-weight: 600; }
+.bun-table td { display: table-cell; }
+.bun-total { display: block; font: 700 20px/1 var(--font-display); letter-spacing: -.02em; }
+.bun-per { display: block; margin-top: 5px; color: var(--muted); font-size: 13px; }
+.bun-save { display: inline-block; margin-top: 7px; font-size: 12px; font-weight: 600; color: var(--ember-2); background: color-mix(in srgb, var(--ember) 12%, transparent); padding: 2px 9px; border-radius: 999px; }
+.bun-save.none { color: var(--muted); background: none; padding: 0; font-weight: 400; }
+.bun-best td, .bun-best th { background: linear-gradient(180deg, color-mix(in srgb, var(--ember) 9%, transparent), transparent); }
+.bun-fine { color: var(--muted); font-size: 13px; margin: 14px 2px 0; }
+
+/* ---------- pricing: enterprise retainer ---------- */
+.ent { margin-top: clamp(56px, 7vw, 84px); display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 22px 40px; background: linear-gradient(135deg, color-mix(in srgb, var(--ember) 12%, transparent), var(--panel) 60%); border: 1px solid color-mix(in srgb, var(--ember-2) 38%, transparent); border-radius: 24px; padding: clamp(26px, 4vw, 40px); }
+.ent-head { grid-column: 1; }
+.ent-head h3 { font: 600 clamp(24px, 3.2vw, 32px)/1.1 var(--font-display); letter-spacing: -.025em; margin: 0; }
+.ent-head p { color: var(--muted); margin: 8px 0 0; }
+.ent-list { grid-column: 1; list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; color: #dfe4ea; font-size: 15px; }
+.ent-list li { display: flex; gap: 10px; }
+.ent-list li::before { content: ""; flex: none; width: 7px; height: 7px; margin-top: 8px; background: var(--ember); transform: rotate(45deg); }
+.ent-cta { grid-column: 2; grid-row: 1 / span 2; display: flex; flex-direction: column; align-items: flex-end; gap: 14px; text-align: right; }
+.ent-price { font: 700 clamp(22px, 2.6vw, 28px)/1.1 var(--font-display); letter-spacing: -.02em; white-space: nowrap; }
+@media (max-width: 760px) { .ent { grid-template-columns: 1fr; } .ent-cta { grid-column: 1; grid-row: auto; align-items: flex-start; text-align: left; } .ent-cta .btn { width: 100%; justify-content: center; } }
+
+/* ---------- pricing: add-ons ---------- */
+.addons { margin-top: 30px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.addon { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+.addon-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.addon h4 { font: 600 16px/1.25 var(--font-display); letter-spacing: -.01em; margin: 0; }
+.addon-price { flex: none; font: 700 16px/1 var(--font-display); color: var(--ember-2); }
+.addon p { color: var(--muted); font-size: 14px; margin: 10px 0 0; }
+@media (max-width: 760px) { .addons { grid-template-columns: 1fr; max-width: 460px; margin-inline: auto; } }
+
+/* ---------- pricing: terms + closing CTA ---------- */
+.terms { margin-top: 26px; list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 28px; max-width: 760px; margin-inline: auto; color: #dfe4ea; font-size: 15px; }
+.terms li { display: flex; gap: 10px; }
+.terms li::before { content: ""; flex: none; width: 7px; height: 7px; margin-top: 8px; background: var(--ember); transform: rotate(45deg); }
+@media (max-width: 620px) { .terms { grid-template-columns: 1fr; } }
+.prc-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: clamp(48px, 6vw, 72px) auto clamp(60px, 8vw, 100px); }
+.prc-cta .btn { min-width: 200px; justify-content: center; }
+
+/* ---------- client reviews ---------- */
+#reviews h2 em { font-style: normal; background: linear-gradient(90deg, var(--ember), var(--ember-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.rv-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 34px; }
+.rv-stat { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 22px 18px; text-align: center; }
+.rv-big { display: block; font: 700 clamp(22px, 2.6vw, 30px)/1 var(--font-display); letter-spacing: -.02em; background: linear-gradient(180deg, var(--ember-2), var(--ember)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.rv-lab { display: block; margin-top: 8px; color: var(--muted); font-size: 13px; }
+@media (max-width: 680px) { .rv-stats { grid-template-columns: repeat(2, 1fr); } }
+
+.rv-tabs { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 34px; }
+.rv-pill { border: 1px solid var(--line); background: var(--panel); color: var(--muted); font: 600 14px/1 var(--font-body); padding: 10px 16px; border-radius: 999px; cursor: pointer; transition: color .2s, border-color .2s, background .2s; }
+.rv-pill:hover { color: var(--fg); border-color: color-mix(in srgb, var(--ember-2) 40%, transparent); }
+.rv-pill.on { color: var(--on-accent); border-color: transparent; background: linear-gradient(180deg, var(--ember-2), var(--ember)); box-shadow: 0 6px 18px color-mix(in srgb, var(--ember) 30%, transparent); }
+
+.reviews { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 26px; }
+.review { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 20px; padding: 24px; margin: 0; transition: transform .25s, border-color .25s; }
+.review:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--ember-2) 40%, transparent); }
+.rv-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.rv-stars { display: inline-flex; gap: 2px; font-size: 15px; color: var(--ember); letter-spacing: 1px; }
+.rv-star.off { color: rgb(255 255 255 / .18); }
+.rv-result { flex: none; font-size: 12px; font-weight: 700; color: #57d49b; background: rgb(60 190 120 / .12); border: 1px solid rgb(60 190 120 / .25); padding: 4px 10px; border-radius: 999px; text-align: center; }
+.rv-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
+.rv-tag { font-size: 12px; font-weight: 600; color: #dfe4ea; background: rgb(255 255 255 / .05); border: 1px solid var(--line); padding: 4px 10px; border-radius: 8px; }
+.rv-tag.scr { color: var(--ember-2); background: color-mix(in srgb, var(--ember) 10%, transparent); border-color: color-mix(in srgb, var(--ember) 25%, transparent); }
+.review blockquote { margin: 16px 0 0; font-size: 15px; line-height: 1.55; color: #dfe4ea; flex: 1; }
+.rv-by { display: flex; align-items: center; gap: 12px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.rv-av { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--ember), var(--ember-2)); color: var(--on-accent); font: 700 14px/1 var(--font-display); }
+.rv-id { display: flex; flex-direction: column; min-width: 0; }
+.rv-name { font: 600 15px/1.2 var(--font-display); letter-spacing: -.01em; }
+.rv-meta { color: var(--muted); font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.reviews.swap .review { animation: rise .45s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--k, 0) * 55ms); }
+@media (max-width: 960px) { .reviews { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .reviews { grid-template-columns: 1fr; max-width: 460px; margin-inline: auto; } }
+
+.rv-cta { margin-top: clamp(40px, 6vw, 64px); display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 24px 40px; background: linear-gradient(135deg, color-mix(in srgb, var(--ember) 13%, transparent), var(--panel) 62%); border: 1px solid color-mix(in srgb, var(--ember-2) 38%, transparent); border-radius: 24px; padding: clamp(26px, 4vw, 40px); }
+.rv-cta-pill { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #57d49b; background: rgb(60 190 120 / .12); border: 1px solid rgb(60 190 120 / .25); padding: 5px 12px; border-radius: 999px; }
+.rv-cta h3 { font: 600 clamp(24px, 3.2vw, 32px)/1.1 var(--font-display); letter-spacing: -.025em; margin: 14px 0 0; }
+.rv-cta p { color: var(--muted); margin: 10px 0 0; max-width: 560px; text-wrap: pretty; }
+.rv-cta p strong { color: var(--fg); }
+.rv-cta-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.rv-cta-chips span { font-size: 12.5px; font-weight: 600; color: #dfe4ea; background: rgb(255 255 255 / .05); border: 1px solid var(--line); padding: 5px 11px; border-radius: 8px; }
+.rv-cta-btns { display: flex; flex-direction: column; gap: 12px; }
+.rv-cta-btns .btn { min-width: 180px; justify-content: center; }
+@media (max-width: 760px) { .rv-cta { grid-template-columns: 1fr; } .rv-cta-btns { flex-direction: row; flex-wrap: wrap; } .rv-cta-btns .btn { flex: 1; min-width: 150px; } }
+
+.reviews.rv-soon-wrap { display: block; margin-top: 26px; }
+.rv-soon { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; background: var(--panel); border: 1px dashed var(--line); border-radius: 22px; padding: clamp(32px, 5vw, 52px) 24px; }
+.rv-soon .rv-stars { font-size: 18px; margin-bottom: 8px; }
+.rv-soon h3 { font: 600 clamp(20px, 2.6vw, 26px)/1.15 var(--font-display); letter-spacing: -.02em; margin: 0; }
+.rv-soon p { color: var(--muted); max-width: 440px; margin: 10px 0 18px; text-wrap: pretty; }
+
+/* ---------- fullscreen player ---------- */
+.lb { position: fixed; z-index: 100; inset: 0; display: grid; place-items: center; background: rgb(5 7 10 / .92); backdrop-filter: blur(12px); padding: 16px; }
+.lb[hidden] { display: none; }
+.lb-box { position: relative; display: grid; border-radius: 16px; overflow: hidden; background: #000; box-shadow: 0 40px 120px rgb(0 0 0 / .7), 0 0 0 1px rgb(255 255 255 / .1); }
+.lb-box video { display: block; background: #000; }
+.lb-box.vert video { height: min(84vh, 920px); width: auto; max-width: 92vw; }
+.lb-box.horiz video { width: min(92vw, 1180px); height: auto; max-height: 82vh; }
+.lb-box:fullscreen { border-radius: 0; place-items: center; }
+.lb-box:fullscreen video { width: 100vw; height: 100vh; max-width: none; max-height: none; object-fit: contain; }
+.lb-bar { position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: 12px; padding: 34px 16px 14px; background: linear-gradient(transparent, rgb(0 0 0 / .78)); }
+.lb-bar button, .lb-x, .lb-nav { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 50%; border: 1px solid rgb(255 255 255 / .22); background: rgb(14 18 24 / .6); color: #fff; cursor: pointer; font: inherit; transition: background .15s, transform .15s; }
+.lb-bar button:hover, .lb-x:hover, .lb-nav:hover { background: var(--ember); border-color: transparent; transform: scale(1.06); }
+.lb-bar button.is-muted { background: color-mix(in srgb, var(--ember) 35%, #000); border-color: var(--ember); }
+.lb-bar svg, .lb-x svg, .lb-nav svg { width: 19px; height: 19px; }
+.lb-bar svg[hidden] { display: none; }
+.lb-bar input[type=range] { flex: 1; min-width: 0; height: 4px; accent-color: var(--ember); cursor: pointer; }
+.lb-time { font-size: 13px; color: #eee; font-variant-numeric: tabular-nums; min-width: 38px; text-align: right; }
+.lb-x { position: absolute; z-index: 2; top: calc(14px + env(safe-area-inset-top, 0px)); right: calc(14px + env(safe-area-inset-right, 0px)); }
+.lb-nav { position: absolute; z-index: 2; top: 50%; translate: 0 -50%; }
+.lb-nav.prev { left: calc(14px + env(safe-area-inset-left, 0px)); }
+.lb-nav.next { right: calc(14px + env(safe-area-inset-right, 0px)); }
+body.lb-open { overflow: hidden; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 960px) { .links { gap: 20px; } }
+@media (max-width: 700px) {
+  .logo span, .nav > .btn { display: none; }
+  .nav { padding: 10px 16px; gap: 14px; }
+  .links { flex: 1; justify-content: space-between; gap: 10px; font-size: 14px; max-width: 320px; margin-left: auto; }
+}
+@media (max-width: 560px) {
+  .lb-nav { display: none; }
+  .lb-bar { gap: 8px; padding-inline: 10px; }
+}
+@media (max-width: 380px) { .links { font-size: 13px; } }
+@media (prefers-reduced-motion: reduce) {
+  .tick-track, .tick-group .w, .tick-group .st, .ticker::after { animation: none; }
+  .tick-track { flex-wrap: wrap; justify-content: center; width: auto; }
+}
+:root { --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+/* ---- FW intro: a short edit timeline plays, the logo draws itself in the monitor, then flies into the navbar ---- */
+#intro { display: none; }
+.js #intro { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 24px max(16px, env(safe-area-inset-right, 0px)) 24px max(16px, env(safe-area-inset-left, 0px));
+  background: radial-gradient(70% 55% at 50% 36%, #0f2a2e, var(--bg) 72%); transition: opacity 1s ease, transform 1.3s cubic-bezier(.65,0,.35,1); }
+#intro.out { opacity: 0; transform: scale(1.02); pointer-events: none; }
+.in-stage { width: min(600px, 100%); display: grid; gap: 14px; }
+.in-mon { position: relative; aspect-ratio: 16 / 9; max-width: 100%; display: grid; place-items: center; background: #06080c; border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+  box-shadow: 0 30px 80px rgb(0 0 0 / .6), inset 0 0 90px color-mix(in srgb, var(--ember) 5%, transparent); }
+.in-hud { position: absolute; left: 12px; right: 12px; top: 11px; display: flex; justify-content: space-between; gap: 10px; font: 600 10.5px/1 var(--mono); letter-spacing: .12em; color: var(--muted); }
+.in-tc { color: var(--ember-2); font-variant-numeric: tabular-nums; }
+.in-rec::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 7px; border-radius: 50%; background: var(--ember); vertical-align: 1px; box-shadow: 0 0 8px var(--ember); }
+.in-mon .cm { position: absolute; width: 14px; height: 14px; border: 0 solid rgb(255 255 255 / .25); }
+.in-mon .cm.tl { left: 12px; top: 32px; border-left-width: 1px; border-top-width: 1px; }
+.in-mon .cm.tr { right: 12px; top: 32px; border-right-width: 1px; border-top-width: 1px; }
+.in-mon .cm.bl { left: 12px; bottom: 12px; border-left-width: 1px; border-bottom-width: 1px; }
+.in-mon .cm.br { right: 12px; bottom: 12px; border-right-width: 1px; border-bottom-width: 1px; }
+#inLogo { width: 38%; height: auto; overflow: visible; }
+#inLogo .st { fill: none; stroke: var(--ember-2); stroke-width: 1.3; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-opacity .5s .15s; }
+#inLogo .fl { fill: url(#waGrad); }
+#inLogo { transition: filter 1.1s ease; }
+#inLogo.filled { filter: drop-shadow(0 0 22px color-mix(in srgb, var(--ember) 45%, transparent)); }
+#inLogo.filled .st { stroke-opacity: 0; transition: stroke-opacity .9s ease; }
+#inLogo .gd { fill: none; stroke: rgb(255 255 255 / .22); stroke-width: .6; vector-effect: non-scaling-stroke; }
+#inLogo .gd.dash { stroke-dasharray: 3 4; }
+#inLogo .hd { fill: #0a0d12; stroke: #0d99ff; stroke-width: 1; vector-effect: non-scaling-stroke; }
+#inLogo .gbox { stroke: #0d99ff; stroke-width: 1; fill: rgb(13 153 255 / .04); vector-effect: non-scaling-stroke; }
+#inLogo .guides { opacity: 0; transition: opacity .9s ease; }
+#inLogo.guided .guides { opacity: 1; }
+#inLogo.filled .guides { opacity: 0; transition-duration: 1s; }
+#inLogo .pen { fill: #fff; opacity: 0; transition: opacity .3s; filter: drop-shadow(0 0 3px var(--ember-2)) drop-shadow(0 0 7px var(--ember)); }
+#inLogo.drawing .pen { opacity: 1; }
+.in-dim { position: absolute; left: 50%; top: calc(50% + 25.2% + 10px); transform: translateX(-50%); padding: 3px 6px; border-radius: 3px; background: #0d99ff; color: #fff; font: 700 9.5px/1 var(--mono); opacity: 0; transition: opacity .8s ease; }
+#intro.guided .in-dim { opacity: 1; }
+#intro.filled .in-dim { opacity: 0; }
+#inLogo.fly { transform-origin: 0 0; pointer-events: none; transition: transform 1.25s cubic-bezier(.65,0,.35,1), filter 1.25s ease, opacity .5s ease; filter: drop-shadow(0 0 0 transparent); }
+.in-tl { --p: 0; position: relative; background: #0a0d12; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px 10px; font: 600 10px/1 var(--mono); color: var(--muted); }
+.in-ruler { position: relative; height: 18px; margin-left: 34px;
+  background: repeating-linear-gradient(90deg, rgb(255 255 255 / .28) 0 1px, transparent 1px 12.5%) 0 100% / 100% 7px no-repeat,
+              repeating-linear-gradient(90deg, rgb(255 255 255 / .1) 0 1px, transparent 1px 2.5%) 0 100% / 100% 3px no-repeat; }
+.in-ruler span { position: absolute; top: 0; transform: translateX(4px); font-size: 9px; letter-spacing: .04em; }
+.in-track { display: grid; grid-template-columns: 34px minmax(0, 1fr); align-items: center; height: 24px; margin-top: 4px; }
+.in-track b { font-weight: 700; color: #c3cbd6; letter-spacing: .06em; }
+.lane { position: relative; height: 100%; background: rgb(255 255 255 / .03); border-radius: 4px; }
+.tclip { position: absolute; top: 2px; bottom: 2px; display: flex; align-items: center; padding: 0 8px; border-radius: 4px; overflow: hidden; white-space: nowrap; color: #fff; font-size: 9.5px; letter-spacing: .06em;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .22), inset 0 -1px 0 rgb(0 0 0 / .25); opacity: 0; transform: translateX(18px); transition: opacity .6s ease var(--d, 0s), transform 1s cubic-bezier(.22,1,.36,1) var(--d, 0s); }
+#intro.go .tclip { opacity: 1; transform: none; }
+.tclip.lg { left: 0; width: 100%; background: linear-gradient(180deg, #2fd8c9, #10978c); }
+.tclip.v1 { background: linear-gradient(180deg, #6f5fd6, #5242b8); }
+.tclip.v1.b { background: linear-gradient(180deg, #5f7fd6, #4562b8); }
+.tclip.v1.c { background: linear-gradient(180deg, #8b5fd0, #6c43b2); }
+.tclip.au { left: 0; width: 100%; padding: 0; background: linear-gradient(180deg, #2a8a66, #1d6a4e); }
+.tclip.au svg { width: 100%; height: 100%; display: block; }
+.in-ph { position: absolute; z-index: 2; top: 6px; bottom: 7px; left: calc(44px + var(--p) * (100% - 54px)); width: 0; pointer-events: none; }
+.in-ph::before { content: ""; position: absolute; top: 4px; bottom: 0; left: -.75px; width: 1.5px; background: var(--ember-2); box-shadow: 0 0 10px var(--ember); }
+.in-tl .lane::after { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(var(--p, 0) * 100%); background: rgb(255 255 255 / .06); border-radius: 4px; pointer-events: none; }
+.in-ph i { position: absolute; top: 0; left: -6px; width: 12px; height: 11px; background: var(--ember-2); clip-path: polygon(0 0, 100% 0, 100% 55%, 50% 100%, 0 55%); }
+.in-skip { justify-self: center; font: 500 12px/1 var(--font-body); letter-spacing: .04em; color: rgb(255 255 255 / .3); }
+@media (max-width: 520px) { .in-hud .in-name { display: none; } .tclip { font-size: 8.5px; padding: 0 5px; } }
+
+/* =========================================================
+   GRADES. Each part of the page has its own colour grade, like a LUT.
+   As you scroll, the accents and the background wash blend into the next grade.
+   To change a grade, edit its two colours here.
+   ========================================================= */
+@property --ember   { syntax: "<color>"; inherits: true; initial-value: #19c2b5; }
+@property --ember-2 { syntax: "<color>"; inherits: true; initial-value: #ff7a3d; }
+@property --wash-1  { syntax: "<color>"; inherits: true; initial-value: #0f3a3c; }
+@property --wash-2  { syntax: "<color>"; inherits: true; initial-value: #3a1f14; }
+html { --wash-1: #0f3a3c; --wash-2: #3a1f14;
+  transition: --ember 1.1s ease, --ember-2 1.1s ease, --wash-1 1.4s ease, --wash-2 1.4s ease; }
+html[data-grade="teal-orange"] { --ember: #19c2b5; --ember-2: #ff7a3d; --wash-1: #0f3a3c; --wash-2: #3a1f14; }
+html[data-grade="arctic"]      { --ember: #4fd6ff; --ember-2: #19c2b5; --wash-1: #0e2c44; --wash-2: #0c3a39; }
+html[data-grade="neon-noir"]   { --ember: #8b6cff; --ember-2: #ff5fa2; --wash-1: #23164a; --wash-2: #3b1030; }
+html[data-grade="golden-hour"] { --ember: #ffb547; --ember-2: #ff7a3d; --wash-1: #3a2a10; --wash-2: #3a1a12; }
+html[data-grade="bleach"]      { --ember: #19c2b5; --ember-2: #8b6cff; --wash-1: #10303a; --wash-2: #221a44; }
+html[data-grade="golden-hour"], html[data-grade="arctic"] { --on-accent: #10100c; }
+html[data-grade="neon-noir"] { --on-accent: #0b0716; }
+
+/* full-page colour wash that re-grades behind everything */
+.grade-wash { position: fixed; inset: 0; z-index: -5; pointer-events: none;
+  background:
+    radial-gradient(60vw 50vh at 8% 12%, var(--wash-1), transparent 70%),
+    radial-gradient(55vw 50vh at 95% 88%, var(--wash-2), transparent 70%); opacity: .55; }
+body { background: transparent; }
+html { background: var(--bg); }
+/* light film grain so the wash reads as an image, not a flat gradient */
+.grade-wash::after { content: ""; position: absolute; inset: -50%; opacity: .07; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grain 1.2s steps(4) infinite; }
+@keyframes grain { 0% { transform: translate(0,0); } 25% { transform: translate(-3%,2%); } 50% { transform: translate(2%,-3%); } 75% { transform: translate(-2%,-1%); } }
+
+/* "LUT" chip: tells the visitor which grade they're looking at */
+.lut { position: fixed; z-index: 55; left: max(16px, env(safe-area-inset-left, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 10px; border-radius: 999px;
+  background: rgb(10 13 18 / .72); backdrop-filter: blur(12px); border: 1px solid rgb(255 255 255 / .08);
+  font: 600 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.lut .sw { display: flex; }
+.lut .sw i { width: 12px; height: 12px; border-radius: 50%; border: 2px solid rgb(10 13 18); }
+.lut .sw i:first-child { background: var(--ember); }
+.lut .sw i:last-child { background: var(--ember-2); margin-left: -5px; }
+.lut b { color: var(--fg); font-weight: 600; }
+.lut b.swap { animation: lutin .5s ease; }
+@keyframes lutin { from { opacity: 0; filter: blur(4px); } }
+@media (max-width: 560px) { .lut { display: none; } }
+
+/* waveform "scope" line under each section label */
+.eyebrow { display: inline-flex; align-items: center; gap: 12px; }
+.eyebrow::after { content: ""; width: 64px; height: 12px; opacity: .8;
+  background: linear-gradient(90deg, var(--ember), var(--ember-2));
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 12'%3E%3Cpath d='M0 6h4l2-4 3 8 3-6 2 3 3-5 3 9 2-6 3 3 3-4 2 5 3-7 3 8 2-5 3 2 3-3 2 4 3-6 3 7 2-3h4' fill='none' stroke='black' stroke-width='1.4'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 12'%3E%3Cpath d='M0 6h4l2-4 3 8 3-6 2 3 3-5 3 9 2-6 3 3 3-4 2 5 3-7 3 8 2-5 3 2 3-3 2 4 3-6 3 7 2-3h4' fill='none' stroke='black' stroke-width='1.4'/%3E%3C/svg%3E") center / contain no-repeat; }
+.pricing .eyebrow { justify-content: center; }
+
+/* cards pick up the live grade on hover */
+.card, .review, .plan, .addon, .rv-stat { transition: border-color .3s, box-shadow .3s, transform .25s; }
+.card:hover, .addon:hover, .rv-stat:hover { border-color: color-mix(in srgb, var(--ember) 45%, transparent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--ember) 15%, transparent), 0 20px 50px color-mix(in srgb, var(--ember) 10%, transparent); }
+.works .reel:hover { box-shadow: 0 0 0 2px var(--ember), 0 20px 50px color-mix(in srgb, var(--ember) 25%, transparent); }
+.ticker { background: linear-gradient(90deg, var(--ember), var(--ember-2) 50%, var(--ember)); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { transition: none; }
+  .grade-wash::after { animation: none; }
+}
+</style>
+</head>
+<body>
+<div class="grade-wash" aria-hidden="true"></div>
+<div class="lut" id="lut" aria-hidden="true"><span class="sw"><i></i><i></i></span>LUT <b id="lutName">Teal &amp; Orange</b></div>
+<div id="intro" aria-hidden="true">
+  <div class="in-stage">
+    <div class="in-mon">
+      <div class="in-hud"><span class="in-rec">REC</span><span class="in-name">PROGRAM · WASAY_AHMED_SEQ</span><span class="in-tc" id="inTc">00:00:00:00</span></div>
+      <i class="cm tl"></i><i class="cm tr"></i><i class="cm bl"></i><i class="cm br"></i>
+      <svg id="inLogo" viewBox="0 0 275 205" width="275" height="205"><g class="guides"><path class="gd dash" d="M137.5 -18 V223 M-18 102.5 H293"/><rect class="gbox" x="0" y="0" width="275" height="205"/><rect class="hd" x="-3" y="-3" width="6" height="6"/><rect class="hd" x="272" y="-3" width="6" height="6"/><rect class="hd" x="-3" y="202" width="6" height="6"/><rect class="hd" x="272" y="202" width="6" height="6"/><rect class="hd" x="134.5" y="-3" width="6" height="6"/><rect class="hd" x="134.5" y="202" width="6" height="6"/><rect class="hd" x="-3" y="99.5" width="6" height="6"/><rect class="hd" x="272" y="99.5" width="6" height="6"/></g><circle class="pen" id="inPen" r="2.4" cx="0" cy="0"/><clipPath id="inWipe"><rect id="inWipeR" x="-2" y="-2" width="0" height="209"/></clipPath><defs><linearGradient id="waGrad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" style="stop-color:var(--ember)"/><stop offset="1" style="stop-color:var(--ember-2)"/></linearGradient></defs><path class="fl" clip-path="url(#inWipe)" fill-rule="evenodd" d="M7.0 5.0 L53.0 200.0 L87.2 200.0 L110.0 121.3 L132.8 200.0 L167.0 200.0 L178.1 156.0 L220.7 156.0 L232.0 200.0 L266.0 200.0 L216.0 5.0 L182.0 5.0 L148.9 136.8 L126.0 58.0 L94.0 58.0 L71.6 135.1 L41.0 5.0 Z M199.2 72.1 L214.5 132.0 L184.1 132.0 Z"/><path class="st" d="M7.0 5.0 L53.0 200.0 L87.2 200.0 L110.0 121.3 L132.8 200.0 L167.0 200.0 L178.1 156.0 L220.7 156.0 L232.0 200.0 L266.0 200.0 L216.0 5.0 L182.0 5.0 L148.9 136.8 L126.0 58.0 L94.0 58.0 L71.6 135.1 L41.0 5.0 Z"/><path class="st" d="M199.2 72.1 L214.5 132.0 L184.1 132.0 Z"/></svg>
+      <span class="in-dim">275 × 205</span>
+    </div>
+    <div class="in-tl">
+      <div class="in-ruler"><span style="left:0">00:00</span><span style="left:25%">00:22</span><span style="left:50%">01:15</span><span style="left:75%">02:07</span></div>
+      <div class="in-track"><b>V2</b><div class="lane"><span class="tclip lg" style="--d:.4s">WASAY_AHMED.MOV</span></div></div>
+      <div class="in-track"><b>V1</b><div class="lane"><span class="tclip v1" style="left:0;width:33%;--d:0s">REELS</span><span class="tclip v1 b" style="left:33.6%;width:32%;--d:.13s">LONG-FORM</span><span class="tclip v1 c" style="left:66.2%;width:33.8%;--d:.26s">THUMBNAILS</span></div></div>
+      <div class="in-track"><b>A1</b><div class="lane"><span class="tclip au" style="--d:.55s"><svg id="inWave" viewBox="0 0 400 20" preserveAspectRatio="none"></svg></span></div></div>
+      <div class="in-ph" id="inPh"><i></i></div>
+    </div>
+    <div class="in-skip">Click to skip</div>
+  </div>
+</div>
+
+<nav class="nav" id="nav" aria-label="Main">
+  <a class="logo" href="#top"><img src="logo.png" alt="WA monogram" width="36" height="28"><span id="brand">Wasay A.</span></a>
+  <div class="links">
+    <a href="#services">Services</a><a href="#projects">Projects</a><a href="#reviews">Reviews</a><a href="#pricing" id="navPricing">Pricing</a><a href="#contact">Contact</a>
+  </div>
+  <a class="btn white" href="#contact">Get Started
+    <svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11 11 3M5 3h6v6"/></svg></a>
+</nav>
+
+<div id="homeView">
+<header class="hero gutter" id="top">
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <div class="hero-copy">
+    <span class="badge" aria-hidden="true">✦</span>
+    <h1>Reels that keep people watching <em>to the last second</em></h1>
+    <p class="sub">I'm Wasay Ahmed, a video editor. I turn raw footage into clean, fast-paced Reels, Shorts and long-form videos in Premiere Pro, and design thumbnails that get the click. Sharp cuts, strong pacing, captions that read well on a phone.</p>
+    <div class="cta">
+      <a class="btn ember" href="#contact">Start a Project
+        <svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11 11 3M5 3h6v6"/></svg></a>
+      <a class="btn ghost" href="#projects">See My Work</a>
+    </div>
+  </div>
+
+  <div class="ticker" id="ticker" aria-label="What I edit"><div class="tick-track" id="tickTrack"></div></div>
+
+  <div class="ring" id="ring" aria-label="Short-form reels"><div class="ring-spin" id="ringSpin"></div></div>
+
+  <div class="pill"><ul id="pill"></ul></div>
+</header>
+
+<section id="services" class="gutter">
+  <div class="wrap">
+    <div class="eyebrow">Services</div>
+    <h2>Everything between raw footage and posted</h2>
+    <p class="lead">Send the clips and a short note on the style you want. I handle the edit and send it back ready to post.</p>
+    <div class="cards">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18h2"/></svg></div>
+        <h3>Short-form editing</h3>
+        <p>Reels, Shorts and TikToks cut for the first three seconds, with tight pacing and on-screen captions.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m10 9.5 4.5 2.5-4.5 2.5z"/></svg></div>
+        <h3>Long-form editing</h3>
+        <p>YouTube videos and podcasts with clean cuts, sound cleanup and a rhythm that holds attention.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h6"/></svg></div>
+        <h3>Captions and motion</h3>
+        <p>Readable subtitles, simple motion graphics and transitions that match your brand, without cluttering the video.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="m21 16-5-5-9 9"/></svg></div>
+        <h3>Thumbnail design</h3>
+        <p>Bold, high-contrast thumbnails built to get the click, matched to the style of your video and your channel.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="gutter">
+  <div class="wrap">
+    <div class="eyebrow">Projects</div>
+    <h2>Selected edits</h2>
+    <p class="lead">Hover over a video to hear it. Click any video to watch it full screen.</p>
+
+    <div class="group" id="shorts-group">
+      <div class="group-head"><h3>Short-form</h3><span>Reels and Shorts</span></div>
+      <div class="works shorts" id="shorts"></div>
+      <div class="showall" id="showAllShortsWrap"><button class="btn ghost" id="showAllShorts" type="button" aria-expanded="false">Show all videos</button></div>
+    </div>
+
+    <div class="group" id="longs-group">
+      <div class="group-head"><h3>Long-form</h3><span>Full-length edits</span></div>
+      <div class="works longs" id="longs"></div>
+      <div class="showall" id="showAllLongsWrap"><button class="btn ghost" id="showAllLongs" type="button" aria-expanded="false">Show all videos</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="gutter">
+  <div class="wrap">
+    <div class="eyebrow">Testimonials</div>
+    <h2>Real creators, <em>real results</em></h2>
+    <p class="lead">How founders, educators and brands turn raw footage into high-retention short-form with my edits.</p>
+    <div class="rv-stats" id="reviewStats"></div>
+    <div class="rv-tabs" id="reviewTabs" role="tablist" aria-label="Filter reviews by package"></div>
+    <div class="reviews" id="reviewGrid"></div>
+    <div class="rv-cta" id="reviewCta"></div>
+  </div>
+</section>
+
+<section id="contact" class="gutter contact">
+  <div class="wrap contact-grid">
+    <div class="contact-copy">
+      <div class="eyebrow">Contact</div>
+      <h2>Have footage that needs editing?</h2>
+      <p class="lead">Write to me right here and the message lands straight in my inbox. Send a link to your raw clips and what you want. I reply within a day.</p>
+      <a class="mail" id="mail" href="#">wasayahmed123891@gmail.com</a>
+      <div class="social" id="social"></div>
+    </div>
+
+    <form class="compose" id="compose" novalidate>
+      <div class="compose-head"><span>New message</span><i aria-hidden="true"></i></div>
+      <label class="row"><span>Name</span><input type="text" name="name" id="cName" autocomplete="name" placeholder="Your name" required></label>
+      <label class="row"><span>Email</span><input type="email" name="email" id="cEmail" autocomplete="email" placeholder="you@example.com" required></label>
+      <label class="row"><span>Subject</span><input type="text" name="subject" id="cSubject" placeholder="What do you need edited?"></label>
+      <textarea name="message" id="cMsg" rows="7" placeholder="Write your message. Include a link to your footage if you have one." required></textarea>
+      <input type="text" name="_honey" id="cHoney" tabindex="-1" autocomplete="off" class="honey" aria-hidden="true">
+      <div class="compose-foot">
+        <button class="btn ember" type="submit" id="cSend">Send</button>
+        <a class="btn ghost" id="cGmail" href="#" target="_blank" rel="noopener">Open in Gmail</a>
+        <span class="compose-note" id="cNote" role="status" aria-live="polite"></span>
+      </div>
+    </form>
+  </div>
+</section>
+
+</div>
+<!-- /homeView -->
+
+<main class="pricing" id="pricingView" hidden>
+  <header class="top gutter">
+    <div class="eyebrow">Pricing</div>
+    <h1>Edits priced by <em>impact</em></h1>
+    <p class="lead">Pick the level of editing your content needs, then bundle reels monthly to pay less per reel. Every project starts with a short chat about your goals.</p>
+  </header>
+  <section class="gutter">
+    <div class="wrap">
+      <div class="plans" id="tiers"></div>
+
+      <div class="prc-head">
+        <h3>Monthly volume bundles</h3>
+        <p>Commit to more reels each month and your per-reel price drops. Mix any tiers you like inside a pack.</p>
+      </div>
+      <div class="bun-wrap" id="bundles"></div>
+
+      <div class="ent" id="enterprise"></div>
+
+      <div class="prc-head"><h3>Optional add-ons</h3></div>
+      <div class="addons" id="addons"></div>
+
+      <div class="prc-head"><h3>What every project includes</h3></div>
+      <ul class="terms" id="terms"></ul>
+
+      <div class="prc-cta">
+        <a class="btn ember" href="#contact">Start a project</a>
+        <a class="btn ghost" href="#contact">Ask for a custom quote</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="gutter"><span id="foot"></span></footer>
+
+<div class="hint gone" id="hint" role="status">Click anywhere once to switch sound on, then just hover a reel to hear it. Click a reel to open it.</div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Video player">
+  <button class="lb-x" id="lbClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="lb-nav prev" id="lbPrev" aria-label="Previous video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+  <button class="lb-nav next" id="lbNext" aria-label="Next video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+  <div class="lb-box vert" id="lbBox">
+    <video id="lbVideo" playsinline loop></video>
+    <div class="lb-bar">
+      <button id="lbPlay" aria-label="Play or pause">
+        <svg id="icPause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+        <svg id="icPlay" viewBox="0 0 24 24" fill="currentColor" hidden><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <input type="range" id="lbSeek" min="0" max="1000" value="0" aria-label="Seek">
+      <span class="lb-time" id="lbTime">0:00</span>
+      <button id="lbMute" aria-label="Mute or unmute">
+        <svg id="icSoundOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+        <svg id="icSoundOff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg>
+      </button>
+      <button id="lbFs" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =========================================================
+   EDIT THIS BLOCK. Everything on the page comes from here.
+   To add a video: upload the MP4 into the "videos" folder, then add a line below
+   with its exact file name (spaces and capital letters matter).
+   ========================================================= */
+const SITE = {
+  brand: "Wasay Ahmed",
+  navName: "Wasay A.",                    // short name shown next to the logo in the top bar
+  city: "Karachi, Pakistan",
+  email: "wasayahmed123891@gmail.com",         // shown on the page, and where the contact form delivers messages
+  web3formsKey: "",                      // paste your free Web3Forms access key here (web3forms.com) so the contact form delivers straight to your inbox
+  socials: [                             // replace with your real links, delete the ones you don't use
+    { label: "Instagram", url: "https://instagram.com/yourhandle" },
+    { label: "LinkedIn",  url: "https://linkedin.com/in/yourprofile" },
+    { label: "WhatsApp",  url: "https://wa.me/92XXXXXXXXXX" }
+  ],
+  pills: ["Short-form Editing", "Long-form Editing", "Captions & Motion", "Thumbnail Design"],
+  ticker: ["Trendy Video Edits", "Real Estate", "Gaming", "Content Creation Edits", "Thumbnail Design"],   // the moving text strip
+
+  featured: { shorts: 4, longs: 3 },     // how many show in Projects before "Show all videos" is pressed (the first ones in each list)
+
+  // title is optional text shown on the card
+  shorts: [
+    { video: "videos/Aqmldgbt0kp6iayjkmcyqvpf4rwigt1c-Qokvur Pug5elkfesxvniso1ylkle3jd-Yoazhcjhfr0t0jwwg4n0koyskt1h-Ywfyvw3e.mp4", title: "" },
+    { video: "videos/32 Aesthetic kitchen organization ideas that are trending right now and still timeless enough to save for later for anyone plann.mp4", title: "" },
+    { video: "videos/Copy of FURQAN AHMED SHAIKH(3).mp4", title: "" },
+    { video: "videos/Ksm Service 8.mp4", title: "" },
+    { video: "videos/Video 2 V3.mp4", title: "" },
+    { video: "videos/Duo Details _ Meta Ad Creative – Trial Project.mp4", title: "" },
+    { video: "videos/Copy Of Furqan Ahmed Shaikh(1).mp4", title: "" },
+    { video: "videos/Copy of FURQAN AHMED SHAIKH(2).mp4", title: "" },
+    { video: "videos/Copy of FURQAN AHMED SHAIKH(4).mp4", title: "" },
+    { video: "videos/Jonash Sample.mp4", title: "" },
+    { video: "videos/Asian Reel 5.mp4",          title: "" },
+    { video: "videos/Perfume Arthur.mp4",        title: "" },
+    { video: "videos/0626.mp4",                  title: "" },
+    { video: "videos/Sample Trial.mp4",          title: "" },
+    { video: "videos/Completetrial.mp4",         title: "" },
+    { video: "videos/short3.mp4",                title: "" },
+    { video: "videos/Char Reel 3 No Bg.mp4",     title: "" },
+    { video: "videos/Devzoo Video 10.mp4",       title: "" },
+    { video: "videos/Devzoo Video 11.mp4",       title: "" },
+    { video: "videos/Devzoo Video 14.mp4",       title: "" },
+    { video: "videos/Devzoo Video 2.mp4",        title: "" },
+    { video: "videos/Whatsapp Video 2026-07-21 At 1.59.01 Pm (1) 2.mp4", title: "" }
+  ],
+  longs: [
+    { video: "videos/Unboxing(1)(1)(1)(1).mp4",           title: "" },
+    { video: "videos/Milestone 6 (1 Minute).mp4",         title: "" },
+    { video: "videos/Why Don't You Know This Video.mp4",  title: "" }
+  ]
+};
+
+/* =========================================================
+   PRICES. Edit this block to set your prices.
+   price: type just the number (for example "3,000"). Leave it empty ("") to show "Let's talk" instead.
+   ========================================================= */
+/* All rates in USD. Edit the numbers here to change the pricing page. */
+const RATES = {
+  currency: "$",
+  tiers: [
+    { name: "Essential Edit", price: 20, audience: "Talking-head, podcasts & daily content",
+      items: ["Clean, professional pacing", "Accurate subtitles & captions", "Royalty-free background music", "Basic color & audio cleanup"] },
+    { name: "Dynamic Edit", price: 30, hot: true, audience: "High-retention & educational content",
+      items: ["Everything in Essential, plus:", "Fast-paced retention cutting", "Dynamic text animations", "B-roll & scene overlays", "Punchy sound effects"] },
+    { name: "High-Impact / Motion", price: 50, audience: "Viral content, paid ads & authority",
+      items: ["Everything in Dynamic, plus:", "Custom motion graphics", "Bespoke visual assets", "Advanced transitions", "Multi-layered sound design"] }
+  ],
+  bundles: [
+    { name: "Single",  reels: 1,  note: "Pay as you go",
+      cols: [ { total: 20, per: 20 }, { total: 30, per: 30 }, { total: 50, per: 50 } ] },
+    { name: "Starter", reels: 5,  note: "Save up to 33%",
+      cols: [ { total: 80, per: 16, save: 20 }, { total: 100, per: 20, save: 50 }, { total: 185, per: 37, save: 65 } ] },
+    { name: "Growth",  reels: 10, note: "Save up to 35%",
+      cols: [ { total: 140, per: 14, save: 60 }, { total: 190, per: 19, save: 110 }, { total: 340, per: 34, save: 160 } ] },
+    { name: "Scale",   reels: 20, best: true, note: "Best value — save up to 40%",
+      cols: [ { total: 240, per: 12, save: 160 }, { total: 350, per: 17.5, save: 250 }, { total: 600, per: 30, save: 400 } ] }
+  ],
+  enterprise: {
+    from: "From $500 / month", audience: "30+ reels per month",
+    items: ["A custom mix of tiers built around your content plan", "I learn your brand and edit every video myself", "Priority turnaround on every delivery", "Hybrid packs (e.g. 15 Dynamic + 5 High-Impact for $425) on request"]
+  },
+  addons: [
+    { name: "Done-For-You Scripting & Hooks", price: "+$30 / reel", note: "+$25 / reel inside 5+ bundles" },
+    { name: "Custom Cover / Thumbnail",       price: "+$10 / reel", note: "Free with 20-reel bundles" },
+    { name: "Rush Delivery · 24 hours",        price: "+$15 / reel", note: "Jump straight to the front of the queue" }
+  ],
+  terms: [
+    "Turnaround of 48–72 hours from footage + brief",
+    "2 complimentary revision rounds on every reel",
+    "Delivered as 1080p MP4 through a shared cloud folder",
+    "Source project files available on request"
+  ]
+};
+
+/* =========================================================
+   CLIENT REVIEWS.  >>> EVERYTHING HERE IS SAMPLE / PLACEHOLDER <<<
+   Swap in your REAL clients before this goes live.
+   stars: 1-5 · tier: "essential" | "dynamic" | "highimpact"
+   scripting: true adds a "+ Scripting" tag · result: optional green result badge
+   meta: their @handle, brand or niche.
+   ========================================================= */
+// Honest service facts (not review numbers). Edit freely.
+const REVIEW_STATS = [
+  { big: "48–72h",      label: "Average turnaround" },
+  { big: "2 free",      label: "Revision rounds per reel" },
+  { big: "1080p",       label: "MP4 delivery" },
+  { big: "Source files", label: "Available on request" }
+];
+// Real client reviews go here. Leave empty to show the "coming soon" state.
+// Shape of each review:
+//   { tier: "essential" | "dynamic" | "highimpact", scripting: true/false,
+//     stars: 1-5, result: "+340K views in 7 days" (optional),
+//     quote: "their actual words", name: "Client or @handle", meta: "brand / niche" }
+const REVIEWS = [];
+
+/* ---------- helpers ---------- */
+const $ = (s) => document.querySelector(s);
+function safeHistory(m, ...a) { try { history[m](...a); } catch (e) {} }
+const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const url = (v) => encodeURI(v.video).replace(/'/g, "%27");
+// Cards play a small preview copy (preview/NAME.mp4) with a poster picture (posters/NAME.jpg); the full video opens in the player.
+// If a preview is missing, the card falls back to the full video by itself.
+const base = (v) => v.video.replace(/^.*\//, "").replace(/\.[^.]+$/, "");
+const previewUrl = (v) => encodeURI("preview/" + base(v) + ".mp4").replace(/'/g, "%27");
+const posterUrl = (v) => encodeURI("posters/" + base(v) + ".jpg").replace(/'/g, "%27");
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+document.title = SITE.brand + " | Video Editor in " + SITE.city.split(",")[0];
+$("#brand").textContent = SITE.navName || SITE.brand;
+$("#foot").textContent = "© " + new Date().getFullYear() + " " + SITE.brand + " · " + SITE.city;
+$("#mail").textContent = SITE.email;
+/* ---------- contact: write a message here, it arrives in your Gmail ---------- */
+(function () {
+  const form = $("#compose"), note = $("#cNote"), send = $("#cSend");
+  const say = (t, c) => { note.textContent = t; note.className = "compose-note" + (c ? " " + c : ""); };
+  const val = () => ({ name: $("#cName").value.trim(), email: $("#cEmail").value.trim(), subject: $("#cSubject").value.trim(), message: $("#cMsg").value.trim() });
+  const gmailLink = () => {                      // opens Gmail's own compose window with everything filled in
+    const v = val(), body = (v.message || "") + (v.name ? "\n\n" + v.name : "") + (v.email ? " (" + v.email + ")" : "");
+    return "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(SITE.email) + "&su=" + encodeURIComponent(v.subject || "Video editing enquiry") + "&body=" + encodeURIComponent(body);
+  };
+  $("#cGmail").addEventListener("click", (e) => { e.currentTarget.href = gmailLink(); });
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const v = val(); let ok = true;
+    [["#cName", v.name], ["#cEmail", /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email) ? "x" : ""], ["#cMsg", v.message]].forEach(([id, x]) => {
+      const el = $(id); const bad = !x; (el.closest(".row") || el).classList.toggle("invalid", bad); if (bad) ok = false;
+    });
+    if (!ok) { say("Please fill in your name, a valid email and a message.", "bad"); return; }
+    if ($("#cHoney").value) return;                // a bot filled the hidden field
+    send.disabled = true; say("Sending...");
+    try {
+      const w3 = SITE.web3formsKey.trim();
+      const r = await fetch(w3 ? "https://api.web3forms.com/submit" : "https://formsubmit.co/ajax/" + encodeURIComponent(SITE.email), {
+        method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(w3
+          ? { access_key: w3, name: v.name, email: v.email, subject: "New message from your portfolio: " + (v.subject || v.name), message: v.message, from_name: "Wasay Ahmed portfolio" }
+          : { name: v.name, email: v.email, subject: v.subject || "Video editing enquiry", message: v.message, _subject: "New message from your portfolio: " + (v.subject || v.name), _template: "table", _captcha: "false" })
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || String(j.success) === "false") { const err = new Error(j.message || ("HTTP " + r.status)); err.fromService = true; throw err; }
+      form.reset(); form.classList.add("sent"); say("Message sent. I will reply to your email within a day.", "ok");
+      setTimeout(() => { form.classList.remove("sent"); }, 6000);
+    } catch (err) {
+      console.error("Contact form:", err);
+      const why = String(err && err.message || "");
+      if (/activat/i.test(why)) say("Almost there: the form has to be confirmed once. An activation email was sent to the inbox. Click it, then press Send again.", "bad");
+      else say("Could not send from here (" + (why || "no connection") + "). Use Open in Gmail instead, it has your message ready.", "bad");
+    }
+    send.disabled = false;
+  });
+  form.addEventListener("input", (e) => { const el = e.target; (el.closest(".row") || el).classList.remove("invalid"); });
+})();
+
+$("#mail").href = "mailto:" + SITE.email;
+$("#social").innerHTML = SITE.socials.map((s) => `<a class="btn ghost" target="_blank" rel="noopener" href="${esc(s.url)}">${esc(s.label)}</a>`).join("");
+$("#pill").innerHTML = SITE.pills.map((p) => `<li>${esc(p)}</li>`).join("");
+
+// the nav is fixed; make it a little more solid once the page has scrolled
+const nav = $("#nav");
+const navPaint = () => nav.classList.toggle("scrolled", scrollY > 20);
+addEventListener("scroll", navPaint, { passive: true }); navPaint();
+
+
+/* ---------- pricing view (built from RATES above) ---------- */
+(function renderPricing() {
+  const R = RATES, c = R.currency, money = (n) => c + (Number.isInteger(n) ? n : n.toFixed(2));
+
+  // editing tiers
+  $("#tiers").innerHTML = R.tiers.map((t, k) => `
+    <article class="plan${t.hot ? " hot" : ""}" style="--k:${k}">
+      ${t.hot ? '<span class="tag">Most popular</span>' : ""}
+      <div class="plan-top"><h2>${esc(t.name)}</h2>
+      <div class="price">${money(t.price)}<small>per reel · ${esc(t.audience)}</small></div></div>
+      <ul>${t.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>
+      <a class="btn ${t.hot ? "ember" : "ghost"}" href="#contact">Start a project</a>
+    </article>`).join("");
+
+  // monthly volume bundles (a table: packs × tiers)
+  const head = "<th scope=\"col\">Monthly pack</th>" + R.tiers.map((t) => `<th scope="col">${esc(t.name)}</th>`).join("");
+  const body = R.bundles.map((b) => `
+    <tr${b.best ? ' class="bun-best"' : ""}>
+      <th scope="row" class="bun-pack">
+        <span class="bun-name">${esc(b.name)}</span>
+        <span class="bun-reels">${b.reels} reel${b.reels > 1 ? "s" : ""} / month</span>
+        <span class="bun-note${b.best ? " on" : ""}">${esc(b.note)}</span>
+      </th>
+      ${b.cols.map((col) => `
+        <td>
+          <span class="bun-total">${money(col.total)}</span>
+          <span class="bun-per">${money(col.per)} / reel</span>
+          ${col.save ? `<span class="bun-save">save ${money(col.save)}</span>` : '<span class="bun-save none">—</span>'}
+        </td>`).join("")}
+    </tr>`).join("");
+  $("#bundles").innerHTML = `<table class="bun-table"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>
+    <p class="bun-fine">Bundle prices are per month and can mix any tiers. Unused reels don't roll over.</p>`;
+
+  // enterprise retainer
+  const e = R.enterprise;
+  $("#enterprise").innerHTML = `
+    <div class="ent-head">
+      <h3>Enterprise retainer</h3>
+      <p>${esc(e.audience)}</p>
+    </div>
+    <ul class="ent-list">${e.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>
+    <div class="ent-cta">
+      <div class="ent-price">${esc(e.from)}</div>
+      <a class="btn ember" href="#contact">Let's talk</a>
+    </div>`;
+
+  // add-ons
+  $("#addons").innerHTML = R.addons.map((a) => `
+    <div class="addon">
+      <div class="addon-top"><h4>${esc(a.name)}</h4><span class="addon-price">${esc(a.price)}</span></div>
+      <p>${esc(a.note)}</p>
+    </div>`).join("");
+
+  // terms
+  $("#terms").innerHTML = R.terms.map((t) => `<li>${esc(t)}</li>`).join("");
+})();
+
+/* ---------- client reviews (stats + tier filter + cards + CTA) ---------- */
+(function renderReviews() {
+  const sec = $("#reviews"), grid = $("#reviewGrid");
+  if (!sec || !grid) return;
+
+  const TIER = { essential: "Essential ($20)", dynamic: "Dynamic ($30)", highimpact: "High-Impact ($50)" };
+  const initials = (n) => n.trim().split(/\s+/).slice(0, 2).map((w) => w[0] || "").join("").toUpperCase() || "★";
+  const starRow = (n) => { n = Math.max(0, Math.min(5, n | 0)); return Array.from({ length: 5 }, (_, i) => `<span class="rv-star${i < n ? "" : " off"}">★</span>`).join(""); };
+
+  // stats
+  const statsEl = $("#reviewStats");
+  if (statsEl) statsEl.innerHTML = REVIEW_STATS.map((s) => `<div class="rv-stat"><span class="rv-big">${esc(s.big)}</span><span class="rv-lab">${esc(s.label)}</span></div>`).join("");
+
+  // which tier filters actually have reviews
+  const present = Object.keys(TIER).filter((t) => REVIEWS.some((r) => r.tier === t));
+  const hasScripting = REVIEWS.some((r) => r.scripting);
+  const filters = [["all", "All reviews"], ...present.map((t) => [t, TIER[t]]), ...(hasScripting ? [["scripting", "+ Scripting"]] : [])];
+
+  const cardHtml = (r, k) => `
+    <figure class="review" style="--k:${k}">
+      <div class="rv-head">
+        <div class="rv-stars" role="img" aria-label="${r.stars | 0} out of 5 stars">${starRow(r.stars)}</div>
+        ${r.result ? `<span class="rv-result">${esc(r.result)}</span>` : ""}
+      </div>
+      <div class="rv-tags">
+        <span class="rv-tag">${esc(TIER[r.tier] || "")}</span>
+        ${r.scripting ? '<span class="rv-tag scr">+ Scripting</span>' : ""}
+      </div>
+      <blockquote>${esc(r.quote)}</blockquote>
+      <figcaption class="rv-by">
+        <span class="rv-av" aria-hidden="true">${esc(initials(r.name))}</span>
+        <span class="rv-id"><span class="rv-name">${esc(r.name)}</span><span class="rv-meta">${esc(r.meta)}</span></span>
+      </figcaption>
+    </figure>`;
+
+  const paint = (f) => {
+    const list = REVIEWS.filter((r) => f === "all" || (f === "scripting" ? r.scripting : r.tier === f));
+    grid.innerHTML = list.map(cardHtml).join("");
+    grid.classList.remove("swap"); void grid.offsetWidth; grid.classList.add("swap");
+  };
+
+  const tabsEl = $("#reviewTabs");
+  if (!REVIEWS.length) {
+    // no real reviews yet: hide the filter tabs, show an honest placeholder
+    if (tabsEl) tabsEl.hidden = true;
+    grid.classList.add("rv-soon-wrap");
+    grid.innerHTML = `
+      <div class="rv-soon">
+        <div class="rv-stars">${starRow(5)}</div>
+        <h3>Client reviews are on the way</h3>
+        <p>I'm collecting words from the creators and brands I'm editing for right now. Loved your edit? Yours could be the first one here.</p>
+        <a class="btn ghost" href="#contact">Work with me</a>
+      </div>`;
+  } else {
+    // tabs
+    if (tabsEl) {
+      tabsEl.hidden = false;
+      tabsEl.innerHTML = filters.map(([f, label], i) => `<button type="button" class="rv-pill${i === 0 ? " on" : ""}" role="tab" aria-selected="${i === 0}" data-f="${f}">${esc(label)}</button>`).join("");
+      tabsEl.addEventListener("click", (e) => {
+        const b = e.target.closest(".rv-pill"); if (!b) return;
+        tabsEl.querySelectorAll(".rv-pill").forEach((x) => { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-selected", on); });
+        paint(b.dataset.f);
+      });
+    }
+    paint("all");
+  }
+
+  // closing CTA
+  const cta = $("#reviewCta");
+  if (cta) cta.innerHTML = `
+    <div class="rv-cta-copy">
+      <span class="rv-cta-pill">Volume bundles · save up to 40%</span>
+      <h3>Ready to scale your short-form?</h3>
+      <p>Start with a single reel from <strong>$20</strong>, or lock in a 5-reel Starter bundle from <strong>$80</strong>. Need viral hooks? Add Done-For-You scripting to any package.</p>
+      <div class="rv-cta-chips">
+        <span>Essential · $20/reel (5 for $80)</span>
+        <span>Dynamic · $30/reel (5 for $100)</span>
+        <span>High-Impact · $50/reel (5 for $185)</span>
+      </div>
+    </div>
+    <div class="rv-cta-btns">
+      <a class="btn ember" href="#pricing">View pricing</a>
+      <a class="btn ghost" href="#contact">Start a project</a>
+    </div>`;
+})();
+
+const homeView = $("#homeView"), priceView = $("#pricingView");
+let view = "home";
+function fadeIn(el) { el.classList.remove("view-in"); void el.offsetWidth; el.classList.add("view-in"); }
+function showView(name, hash, smooth) {
+  const toPrice = name === "pricing";
+  if (toPrice && view !== "pricing") {
+    view = "pricing"; homeView.hidden = true; priceView.hidden = false;
+    scrollTo({ top: 0, behavior: "instant" }); fadeIn(priceView);
+  } else if (toPrice) {
+    scrollTo({ top: 0, behavior: smooth ? "smooth" : "instant" });
+  } else {
+    const wasPricing = view === "pricing";
+    if (wasPricing) { view = "home"; priceView.hidden = true; homeView.hidden = false; dispatchEvent(new Event("resize")); fadeIn(homeView); }
+    const t = hash && hash.length > 1 && document.querySelector(hash);
+    const how = smooth && !wasPricing ? "smooth" : "instant";
+    if (t) t.scrollIntoView({ behavior: how }); else scrollTo({ top: 0, behavior: how });
+  }
+  $("#navPricing").classList.toggle("on", view === "pricing");
+  const h = $("#hint"); if (h) h.style.display = view === "pricing" ? "none" : "";   // the sound hint is only for the video pages
+}
+// The address bar always stays clean (no #services, #pricing, #top): links are handled here instead of by the browser.
+const cleanUrl = () => location.pathname + location.search;
+document.addEventListener("click", (e) => {
+  const a = e.target.closest && e.target.closest('a[href^="#"]');
+  if (!a || a.getAttribute("href").length < 2 || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+  e.preventDefault();
+  const h = a.getAttribute("href"), name = h === "#pricing" ? "pricing" : "home";
+  if (name !== view) safeHistory("pushState", { v: name }, "", cleanUrl());
+  showView(name, h === "#top" ? "" : h, true);
+});
+addEventListener("popstate", (e) => showView(e.state && e.state.v === "pricing" ? "pricing" : "home", "", false));
+addEventListener("hashchange", () => { const h = location.hash; safeHistory("replaceState", { v: h === "#pricing" ? "pricing" : "home" }, "", cleanUrl()); showView(h === "#pricing" ? "pricing" : "home", h, false); });
+// someone opening an old link such as ...github.io/#pricing still lands in the right place, then the address is tidied
+{
+  const h = location.hash;
+  showView(h === "#pricing" ? "pricing" : "home", "", false);
+  safeHistory("replaceState", { v: view }, "", cleanUrl());
+  if (h && h !== "#pricing") setTimeout(() => { const t = h.length > 1 && document.querySelector(h); if (t) t.scrollIntoView({ behavior: "instant" }); }, 0);
+}
+
+// moving text strip: two identical groups so the loop is seamless
+(function () {
+  const words = SITE.ticker.filter(Boolean);
+  if (!words.length) { $("#ticker").remove(); return; }
+  let group = "";
+  for (let r = 0; r < 2; r++) words.forEach((w, k) => { group += `<span class="w" style="--k:${k}">${esc(w)}</span><span class="st" aria-hidden="true">✦</span>`; });
+  const g = `<div class="tick-group">${group}</div>`;
+  $("#tickTrack").innerHTML = g + g.replace('class="tick-group"', 'class="tick-group" aria-hidden="true"');
+})();
+
+/* ---------- cards ---------- */
+const hues = [176, 22, 258, 192, 28, 168, 280, 200, 14];
+function card(v, group, i, style, inRing) {
+  const hue = hues[i % hues.length];
+  const bg = `radial-gradient(120% 70% at 30% 10%, hsl(${hue} 90% 58% / .85), transparent 60%),
+              radial-gradient(90% 60% at 80% 100%, hsl(${(hue + 40) % 360} 80% 40% / .75), transparent 65%),
+              linear-gradient(160deg, hsl(${hue} 40% 14%), #0b0e13)`;
+  const label = v.title ? `<span class="cap">${esc(v.title)}</span>` : "";
+  const el = document.createElement("div");
+  el.className = "reel" + (group === "longs" ? " wide" : "");
+  el.dataset.group = group; el.dataset.i = i; el.dataset.ring = inRing ? "1" : "0"; el.style.cssText = style || "";
+  el.tabIndex = 0; el.setAttribute("role", "button"); el.setAttribute("aria-label", "Open video full screen");
+  el.innerHTML = `<span class="art" style="background:${bg}"></span>
+    <video class="clip" data-src="${esc(previewUrl(v))}" data-full="${esc(url(v))}" muted loop playsinline preload="metadata"></video>
+    ${label}
+    <span class="play" aria-hidden="true"></span>
+    <span class="full" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></span>
+    <span class="snd" role="button" aria-label="Sound on or off">
+      <svg class="off" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg>
+      <svg class="on" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+    </span>`;
+  el.querySelector(".art").style.background = `url("${posterUrl(v)}") center / cover no-repeat, ${bg}`;
+  wire(el, inRing);
+  return el;
+}
+
+/* ---------- sound + playback rules ---------- */
+// One mute setting for the whole page: hover previews and the full screen player share it.
+let muteAll = false, hasGesture = false, playerOpen = false, hoverCard = null;
+// Browsers only allow sound after a real click, tap or key press (moving the mouse does not count), so the first click anywhere turns sound on
+// for the reel the cursor is already resting on.
+["pointerdown", "keydown", "touchstart"].forEach((t) => addEventListener(t, (e) => {
+  const first = !hasGesture; hasGesture = true;
+  if (first && hoverCard && !(e.target.closest && e.target.closest(".snd"))) setSound(hoverCard, true);
+}, { capture: true, passive: true }));
+
+const allCards = new Set(), visible = new Set(), forced = new Set();
+// on a touch screen, any reel you unmuted goes quiet again about a second after you start scrolling
+let scrollMuteTimer = 0;
+addEventListener("scroll", () => {
+  if (scrollMuteTimer || !matchMedia("(pointer: coarse)").matches) return;
+  scrollMuteTimer = setTimeout(() => {
+    scrollMuteTimer = 0;
+    if (playerOpen) return;
+    if (typeof ringSoundTap === "function") ringSoundTap(null, false);
+    allCards.forEach((x) => { const xv = x.querySelector("video"); if (xv && !xv.muted) xv.muted = true; });
+  }, 1000);
+}, { passive: true });
+const MAXPLAY = innerWidth < 700 ? 4 : 8, RINGPLAY = innerWidth < 700 ? 3 : 5;     // only a handful of videos play at once, so the page stays smooth
+
+function setSound(c, on) {
+  const v = c.querySelector("video");
+  if (!v || c.classList.contains("nofile")) return;
+  if (on) {
+    if (muteAll || !hasGesture) return;          // browsers need one click on the page before they allow sound
+    v.muted = false;
+    const p = v.play(); if (p && p.catch) p.catch(() => { v.muted = true; });
+  } else v.muted = true;
+}
+function wire(c, inRing) {
+  const v = c.querySelector("video");
+  allCards.add(c);
+  v.addEventListener("loadeddata", () => c.classList.add("ready"));
+  v.addEventListener("error", () => {
+    if (v.dataset.full && v.dataset.src !== v.dataset.full) { v.dataset.src = v.dataset.full; v.src = v.dataset.full + "#t=0.1"; return; }   // no preview file: use the full video
+    c.classList.add("nofile"); c.classList.remove("ready", "sound"); allCards.delete(c); visible.delete(c); v.remove(); });
+  v.addEventListener("volumechange", () => c.classList.toggle("sound", !v.muted));   // icon always follows the real state
+  seen.observe(c);
+  c.querySelector(".snd").addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (v.muted) { muteAll = false; setSound(c, true); } else { muteAll = true; allCards.forEach((x) => { const xv = x.querySelector("video"); if (xv) xv.muted = true; }); }
+    paintLbMute();
+    if (inRing && typeof ringSoundTap === "function") ringSoundTap(c, !v.muted);   // on a phone the unmuted reel comes to the middle and waits there
+  });
+  if (!inRing) {                 // ring cards are handled by the ring (it centres them first)
+    c.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") { hoverCard = c; forced.add(c); setSound(c, true); } });
+    c.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") { if (hoverCard === c) hoverCard = null; forced.delete(c); setSound(c, false); } });
+  }
+  c.addEventListener("click", () => { if (!c.classList.contains("nofile")) openPlayer(c.dataset.group, +c.dataset.i, c); });
+  c.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); c.click(); } });
+}
+// a video is only downloaded once it is about to be seen
+function ensureLoaded(c) {
+  const v = c.querySelector("video");
+  if (v && v.dataset.src && !v.getAttribute("src")) v.src = v.dataset.src + "#t=0.1";
+}
+const seen = new IntersectionObserver((entries) => {
+  entries.forEach((en) => {
+    if (en.isIntersecting) { visible.add(en.target); return; }
+    visible.delete(en.target);                                   // scrolled away: it stops (balance) and goes quiet
+    const v = en.target.querySelector("video");
+    if (v && !v.muted && !playerOpen) v.muted = true;
+    if (typeof ringSoundTap === "function") ringSoundTap(null, false);
+  });
+  balance();
+}, { rootMargin: "100px" });
+function balance() {
+  const cx = innerWidth / 2, cy = innerHeight / 2, list = [], front = [];
+  visible.forEach((c) => {
+    if (c.classList.contains("nofile")) return;
+    if (c.dataset.ring === "1") { if (c.dataset.back !== "1") { ensureLoaded(c); front.push([c.classList.contains("focus") ? 9 : +c.dataset.face || 0, c]); } return; }
+    ensureLoaded(c);
+    const r = c.getBoundingClientRect();
+    list.push([forced.has(c) ? -1 : Math.hypot(r.left + r.width / 2 - cx, r.top + r.height / 2 - cy), c]);
+  });
+  list.sort((a, b) => a[0] - b[0]); front.sort((a, b) => b[0] - a[0]);
+  const on = new Set(list.slice(0, MAXPLAY).map((x) => x[1]));
+  front.slice(0, RINGPLAY).forEach((x) => on.add(x[1]));      // ring: the 5 reels facing you play, the rest wait their turn
+  allCards.forEach((c) => {
+    const v = c.querySelector("video"); if (!v) return;
+    if (on.has(c) && !playerOpen) { if (v.paused) v.play().catch(() => {}); }
+    else if (!v.paused) { if (!c.classList.contains("sound")) v.pause(); }
+  });
+}
+setInterval(balance, 450);
+
+/* ---------- rotating ring (hero) ---------- */
+const ring = $("#ring"), spin = $("#ringSpin"), N = SITE.shorts.length;
+let theta = 0, lock = null, lockCard = null, lastOver = 0, ringInView = true, R = 600;
+const ptr = { x: -1, y: -1 }, lockPtr = { x: -1, y: -1 };
+let movedAway = false, touchHold = false, vel = 0, dragging = false, resumeAt = 0;   // vel: swipe momentum in degrees per second
+if (N) {
+  SITE.shorts.forEach((v, i) => spin.appendChild(card(v, "shorts", i, `--i:${i}`, true)));
+  ring.style.setProperty("--n", N);
+  const ringCards = [...spin.children];
+  const fit = () => {                            // radius so neighbours sit side by side with a small gap
+    const w = ringCards[0].offsetWidth;
+    R = (N >= 3 ? (w / 2) / Math.tan(Math.PI / N) * 1.1 : w * .9) + 18;
+    ring.style.setProperty("--R", R + "px"); ring.style.perspective = Math.round(R * 3.2) + "px";
+  };
+  fit(); addEventListener("resize", fit);
+  new IntersectionObserver((e) => { ringInView = e[0].isIntersecting; if (!ringInView) releaseFocus(); }).observe(ring);   // scrolled past the ring: it stops turning and lets go of any reel
+  addEventListener("pointermove", (e) => { ptr.x = e.clientX; ptr.y = e.clientY; if (lock !== null && Math.hypot(ptr.x - lockPtr.x, ptr.y - lockPtr.y) > 8) movedAway = true; }, { passive: true });
+  document.documentElement.addEventListener("pointerleave", () => { ptr.x = ptr.y = -1; });
+  const step = 360 / N;
+  // swipe the ring with a finger (or pen): vertical swipes still scroll the page, horizontal ones turn the ring
+  let dragId = null, dragX = 0, dragT = 0, dragMoved = 0;
+  ring.addEventListener("pointerdown", (e) => {
+    if (e.pointerType === "mouse") return;
+    dragId = e.pointerId; dragX = e.clientX; dragT = performance.now(); dragMoved = 0; vel = 0;
+  });
+  addEventListener("pointermove", (e) => {
+    if (e.pointerId !== dragId) return;
+    const dx = e.clientX - dragX, now = performance.now(), dtm = Math.max(1, now - dragT);
+    dragMoved += Math.abs(dx);
+    if (!dragging && dragMoved > 6) { dragging = true; releaseFocus(); }
+    if (dragging) {
+      const deg = dx / R * 57.3;
+      theta += deg; vel = vel * .6 + (deg / dtm * 1000) * .4;
+    }
+    dragX = e.clientX; dragT = now;
+  }, { passive: true });
+  const endDrag = (e) => {
+    if (e.pointerId !== dragId) return;
+    dragId = null;
+    if (dragging) { resumeAt = performance.now() + 1200; if (Math.abs(vel) > 400) vel = Math.sign(vel) * 400; }
+    setTimeout(() => { dragging = false; }, 0);
+  };
+  addEventListener("pointerup", endDrag); addEventListener("pointercancel", endDrag);
+  ring.addEventListener("click", (e) => { if (dragging) { e.stopPropagation(); e.preventDefault(); } }, true);
+  const takeFocus = (c) => {
+    if (dragging || touchHold) return;
+    const i = +c.dataset.i;
+    if (lock === i) return;
+    if (lock !== null && !movedAway) return;     // the ring is sliding under a still mouse: keep the reel you chose
+    releaseFocus();
+    lock = i; movedAway = false; lockPtr.x = ptr.x; lockPtr.y = ptr.y; lockCard = c; c.classList.add("focus"); ring.classList.add("has-focus"); forced.add(c); lastOver = performance.now();
+  };
+  const releaseFocus = () => {
+    if (lockCard) { setSound(lockCard, false); lockCard.classList.remove("focus"); forced.delete(lockCard); }
+    lock = null; lockCard = null; touchHold = false; ring.classList.remove("has-focus");
+  };
+  // unmute tap: bring that reel to the middle and hold it; mute tap, a swipe, or scrolling away lets the ring spin again
+  var ringSoundTap = (c, on) => {
+    if (on) {
+      if (lockCard !== c) { releaseFocus(); lock = +c.dataset.i; lockCard = c; c.classList.add("focus"); ring.classList.add("has-focus"); forced.add(c); }
+      touchHold = true; lastOver = performance.now();
+    } else if (!c || lockCard === c) { if (touchHold) releaseFocus(); }
+  };
+  ringCards.forEach((c) => {
+    c.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") { ptr.x = e.clientX; ptr.y = e.clientY; takeFocus(c); } });
+    c.addEventListener("focus", () => { if (c.matches(":focus-visible")) takeFocus(c); });   // keyboard only: a tap must not lock the ring
+    c.addEventListener("blur", () => { if (lockCard === c) releaseFocus(); });
+  });
+  var ringTick = (dt, now) => {
+    if (!ringInView || playerOpen) return;
+    if (dragging) { spin.style.transform = `translateZ(${-R}px) rotateY(${theta}deg)`; ringCards.forEach((c, i) => { const f = Math.cos((i * step + theta) * Math.PI / 180); c.dataset.face = f.toFixed(3); c.dataset.back = f > .15 ? "0" : "1"; }); return; }
+    if (Math.abs(vel) > 1) { theta += vel * dt; vel *= Math.exp(-dt * 3); } else vel = 0;
+    if (lock !== null) {
+      // glide the hovered reel to the middle, hold it, and let go ~1 second after the cursor leaves it
+      const d = (((-lock * step - theta) % 360) + 540) % 360 - 180;
+      let settled = false;
+      if (Math.abs(d) > .2) { theta += d * Math.min(1, dt * 4.5); lastOver = now; } else { theta += d; settled = true; }
+      if (touchHold) { spin.style.transform = `translateZ(${-R}px) rotateY(${theta}deg)`; ringCards.forEach((c, i) => { const f = Math.cos((i * step + theta) * Math.PI / 180); c.dataset.face = f.toFixed(3); c.dataset.back = f > .15 ? "0" : "1"; }); return; }
+      const r = lockCard.getBoundingClientRect();
+      const over = !movedAway || (ptr.x >= r.left - 6 && ptr.x <= r.right + 6 && ptr.y >= r.top - 6 && ptr.y <= r.bottom + 6);
+      if (over) { lastOver = now; setSound(lockCard, true); }
+      else if (settled) { setSound(lockCard, false); if (now - lastOver > 1000) releaseFocus(); }
+    } else if (!reduceMotion && now > resumeAt) theta -= 8 * dt;
+    if (theta > 720 || theta < -720) theta %= 360;
+    spin.style.transform = `translateZ(${-R}px) rotateY(${theta}deg)`;
+    ringCards.forEach((c, i) => { const f = Math.cos((i * step + theta) * Math.PI / 180); c.dataset.face = f.toFixed(3); c.dataset.back = f > .15 ? "0" : "1"; });
+  };
+  spin.style.transform = `translateZ(${-R}px) rotateY(0deg)`;
+} else { ring.remove(); }
+
+/* ---------- Projects: a few featured videos, "Show all videos" for the rest ---------- */
+function featuredGroup(group, el, count, btn, wrap) {
+  const list = SITE[group], first = Math.min(count, list.length);
+  el.classList.add("collapsed");
+  list.slice(0, first).forEach((v, i) => el.appendChild(card(v, group, i)));
+  if (list.length <= first) { wrap.remove(); return; }
+  let expanded = false, built = false;
+  btn.addEventListener("click", () => {
+    expanded = !expanded;
+    if (expanded && !built) { built = true; list.slice(first).forEach((v, i) => el.appendChild(card(v, group, first + i))); }
+    [...el.children].forEach((c, i) => { c.hidden = !expanded && i >= first; });
+    el.classList.toggle("collapsed", !expanded);
+    btn.textContent = expanded ? "Show less" : "Show all videos";
+    btn.setAttribute("aria-expanded", expanded);
+    if (!expanded) el.scrollIntoView({ block: "nearest" });
+    balance();
+  });
+}
+if (N) featuredGroup("shorts", $("#shorts"), SITE.featured.shorts, $("#showAllShorts"), $("#showAllShortsWrap")); else $("#shorts-group").remove();
+if (SITE.longs.length) featuredGroup("longs", $("#longs"), SITE.featured.longs, $("#showAllLongs"), $("#showAllLongsWrap")); else $("#longs-group").remove();
+
+// one animation loop drives the ring
+let lastT = performance.now();
+(function frame(now) {
+  const dt = Math.min(.05, (now - lastT) / 1000); lastT = now;
+  if (typeof ringTick === "function") ringTick(dt, now);
+  requestAnimationFrame(frame);
+})(lastT);
+
+if (!allCards.size) $("#hint").remove();
+const hint = $("#hint");
+function dismissHint() { if (hint) { hint.dataset.d = 1; hint.classList.add("gone"); } ["pointerdown", "keydown", "touchstart"].forEach((t) => removeEventListener(t, dismissHint, true)); }
+["pointerdown", "keydown", "touchstart"].forEach((t) => addEventListener(t, dismissHint, true));
+
+/* ---------- full screen player ---------- */
+const lb = $("#lb"), lbBox = $("#lbBox"), lv = $("#lbVideo"), seek = $("#lbSeek");
+let cur = { group: "shorts", i: 0 }, lastFocus = null, seeking = false;
+const fmt = (t) => { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0"); };
+function paintLbMute() {                          // the icon always shows what the video is really doing
+  $("#icSoundOn").toggleAttribute("hidden", lv.muted); $("#icSoundOff").toggleAttribute("hidden", !lv.muted);   // (SVG icons need the attribute, not the .hidden property)
+  $("#lbMute").classList.toggle("is-muted", lv.muted);
+  $("#lbMute").setAttribute("aria-label", lv.muted ? "Unmute" : "Mute");
+}
+function paintPlay() { $("#icPause").toggleAttribute("hidden", lv.paused); $("#icPlay").toggleAttribute("hidden", !lv.paused); }
+function load(group, i) {
+  const list = SITE[group]; i = (i + list.length) % list.length; cur = { group, i };
+  lbBox.className = "lb-box " + (group === "longs" ? "horiz" : "vert");
+  lv.src = url(list[i]); lv.muted = muteAll; paintLbMute(); seek.value = 0; $("#lbTime").textContent = "0:00";
+  lv.play().catch(() => { lv.muted = true; lv.play().catch(() => {}); });   // the icon switches to "muted" by itself
+  $("#lbPrev").hidden = $("#lbNext").hidden = list.length < 2;
+}
+function openPlayer(group, i, from) {
+  lastFocus = from || document.activeElement; playerOpen = true;
+  allCards.forEach((c) => { const v = c.querySelector("video"); if (v) { v.muted = true; v.pause(); } });
+  document.body.classList.add("lb-open"); lb.hidden = false; load(group, i); $("#lbClose").focus();
+}
+function closePlayer() {
+  if (lb.hidden) return;
+  if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  lv.pause(); lv.removeAttribute("src"); lv.load();
+  lb.hidden = true; document.body.classList.remove("lb-open"); playerOpen = false; balance();
+  if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+}
+function toggleFs() {
+  if (document.fullscreenElement) { document.exitFullscreen(); return; }
+  if (lbBox.requestFullscreen) lbBox.requestFullscreen().catch(() => {});
+  else if (lv.webkitEnterFullscreen) lv.webkitEnterFullscreen();   // iPhone
+}
+$("#lbClose").addEventListener("click", closePlayer);
+lb.addEventListener("click", (e) => { if (e.target === lb) closePlayer(); });
+$("#lbPrev").addEventListener("click", () => load(cur.group, cur.i - 1));
+$("#lbNext").addEventListener("click", () => load(cur.group, cur.i + 1));
+$("#lbPlay").addEventListener("click", () => { lv.paused ? lv.play() : lv.pause(); });
+lv.addEventListener("click", () => { lv.paused ? lv.play() : lv.pause(); });
+lv.addEventListener("play", paintPlay); lv.addEventListener("pause", paintPlay);
+lv.addEventListener("volumechange", paintLbMute);
+$("#lbMute").addEventListener("click", () => { muteAll = !lv.muted; lv.muted = muteAll; if (!muteAll) lv.play().catch(() => {}); });
+$("#lbFs").addEventListener("click", toggleFs);
+lv.addEventListener("timeupdate", () => { if (!seeking && lv.duration) seek.value = (lv.currentTime / lv.duration) * 1000; $("#lbTime").textContent = fmt(lv.currentTime); });
+seek.addEventListener("input", () => { seeking = true; if (lv.duration) lv.currentTime = (seek.value / 1000) * lv.duration; });
+seek.addEventListener("change", () => { seeking = false; });
+addEventListener("keydown", (e) => {
+  if (lb.hidden) return;
+  if (e.key === "Escape") closePlayer();
+  else if (e.key === "ArrowLeft") load(cur.group, cur.i - 1);
+  else if (e.key === "ArrowRight") load(cur.group, cur.i + 1);
+  else if (e.key.toLowerCase() === "m") $("#lbMute").click();
+  else if (e.key.toLowerCase() === "f") toggleFs();
+  else if (e.key === " " && document.activeElement.tagName !== "BUTTON" && document.activeElement !== seek) { e.preventDefault(); $("#lbPlay").click(); }
+});
+paintLbMute();
+
+/* ---------- starfield ---------- */
+(function () {
+  const c = $("#stars"), ctx = c.getContext("2d");
+  function draw() {
+    const w = c.width = c.offsetWidth * devicePixelRatio, h = c.height = c.offsetHeight * devicePixelRatio;
+    ctx.clearRect(0, 0, w, h);
+    let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    for (let i = 0; i < 90; i++) {
+      const x = rnd() * w, y = rnd() * h * 0.7, r = (rnd() * 1.3 + 0.4) * devicePixelRatio;
+      ctx.fillStyle = `rgba(225,240,255,${0.25 + rnd() * 0.6})`;
+      ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill();
+    }
+  }
+  draw(); addEventListener("resize", draw);
+})();
+/* ---------- FW intro: an edit timeline plays and the logo draws itself, while the videos load in the background ---------- */
+(function () {
+  window.__fwBuild = true;                       // tells the safety net in <head> the intro script is running
+  const root = document.documentElement;
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  const showHint = () => { if (hint && hint.isConnected && !hint.dataset.d) { hint.classList.remove("gone"); setTimeout(dismissHint, 12000); } };
+  const finish = () => { const I = $("#intro"); if (I) I.remove(); const L = $("#inLogo"); if (L) L.remove(); root.style.overflow = ""; showHint(); };
+
+  // download the reels while the intro plays: the ring reels facing you first, then the rest of the ring, then the featured grid
+  function preloadVideos() {
+    const ringCards = [...document.querySelectorAll("#ringSpin .reel")]
+      .sort((a, b) => (+b.dataset.face || 0) - (+a.dataset.face || 0));
+    const list = [...ringCards, ...document.querySelectorAll(".works .reel")];
+    let i = 0, active = 0;
+    const MAX = innerWidth < 700 ? 2 : 3;          // a few at a time, so the first ones finish quickly
+    (function next() {
+      while (active < MAX && i < list.length) {
+        const c = list[i++], v = c.querySelector("video");
+        if (!v || c.classList.contains("nofile") || v.readyState >= 4) continue;
+        active++;
+        let fin = false; const end = () => { if (fin) return; fin = true; active--; next(); };
+        v.addEventListener("canplaythrough", end, { once: true });
+        v.addEventListener("error", end, { once: true });
+        setTimeout(end, 12000);
+        v.preload = "auto"; ensureLoaded(c);
+      }
+    })();
+  }
+  // true once the reels facing you can play
+  async function frontReady(maxMs) {
+    const t0 = performance.now();
+    const front = () => [...document.querySelectorAll("#ringSpin .reel")]
+      .filter((c) => c.dataset.back !== "1" && !c.classList.contains("nofile"))
+      .sort((a, b) => (+b.dataset.face || 0) - (+a.dataset.face || 0)).slice(0, RINGPLAY);
+    while (performance.now() - t0 < maxMs) {
+      if (front().every((c) => { const v = c.querySelector("video"); return !v || v.readyState >= 3; })) return;
+      await sleep(120);
+    }
+  }
+
+  async function playIntro() {
+    const I = $("#intro"), L = $("#inLogo"), navImg = document.querySelector(".nav .logo img");
+    if (!I || !L) { if (I) I.remove(); return null; }
+    root.style.overflow = "hidden";
+    let skip = false; const onSkip = () => { skip = true; };
+    const EV = ["pointerdown", "keydown", "wheel", "touchstart"];
+    EV.forEach((ev) => addEventListener(ev, onSkip, { capture: true, passive: true }));
+    const tween = (ms, fn) => new Promise((res) => { const t0 = performance.now(); (function f() { const p = skip ? 1 : Math.min(1, (performance.now() - t0) / ms); fn(p); if (p < 1) setTimeout(f, 16); else res(); })(); });
+    const wait = (ms) => skip ? sleep(0) : sleep(ms);
+    const sts = [...L.querySelectorAll(".st")], tc = $("#inTc"), ph = $("#inPh");
+    { let d = "", s = 7; const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;     // audio waveform on A1
+      for (let x = 2; x < 400; x += 3) { const h = 1.5 + Math.pow(rnd(), 1.6) * 8 * (0.55 + 0.45 * Math.sin(x / 23)); d += `M${x} ${10 - h}V${10 + h}`; }
+      $("#inWave").innerHTML = `<path d="${d}" stroke="rgb(255 255 255 / .75)" stroke-width="1.2" fill="none"/>`; }
+    const tl = I.querySelector(".in-tl"), pen = $("#inPen"), wipe = $("#inWipeR"), VW = L.viewBox.baseVal.width + 4;
+    const lens = sts.map((s) => s.getTotalLength()), total = lens.reduce((x, y) => x + y, 0);
+    sts.forEach((s, i) => { s.style.strokeDasharray = lens[i] + " " + lens[i]; s.style.strokeDashoffset = lens[i]; });
+    await sleep(80); I.classList.add("go");                     // clips glide onto the tracks
+    await wait(950);
+    L.classList.add("guided"); I.classList.add("guided");       // layout guides + size label
+    await wait(550);
+    L.classList.add("drawing");
+    const FR = 90;                                               // 3 s of sequence at 30 fps, matching the ruler
+    await tween(3600, (p) => {
+      tl.style.setProperty("--p", p.toFixed(4));
+      const fr = Math.min(FR, Math.floor(p * FR + 1e-6)); tc.textContent = "00:00:" + String(Math.floor(fr / 30)).padStart(2, "0") + ":" + String(fr % 30).padStart(2, "0");
+      const d = Math.min(1, Math.max(0, (p - .02) / .7)) * total;   // the outline is traced piece by piece at an even pen speed
+      let acc = 0, tip = null;
+      sts.forEach((s, i) => { const l = lens[i], k = Math.min(l, Math.max(0, d - acc)); s.style.strokeDashoffset = (l - k).toFixed(2); if (k > 0 && k < l) tip = s.getPointAtLength(k); acc += l; });
+      if (tip) { pen.setAttribute("cx", tip.x.toFixed(2)); pen.setAttribute("cy", tip.y.toFixed(2)); }
+      else if (d >= total) L.classList.remove("drawing");
+      wipe.setAttribute("width", (Math.min(1, Math.max(0, (p - .66) / .32)) * VW).toFixed(1));   // the colour fills in behind the playhead
+    });
+    L.classList.remove("drawing"); L.classList.add("filled"); I.classList.add("filled");
+    await Promise.all([wait(900), frontReady(skip ? 0 : 3500)]);     // hold on the finished logo until the reels facing you are ready
+    const sr = L.getBoundingClientRect(), nr = navImg ? navImg.getBoundingClientRect() : { left: 24, top: 24, width: 36, height: 28 };
+    Object.assign(L.style, { position: "fixed", left: sr.left + "px", top: sr.top + "px", width: sr.width + "px", height: sr.height + "px", margin: "0", zIndex: "101" });
+    document.body.appendChild(L); L.classList.add("fly");
+    if (skip) L.style.transitionDuration = ".45s, .45s, .3s";
+    void L.offsetWidth;
+    L.style.transform = `translate(${(nr.left - sr.left).toFixed(1)}px, ${(nr.top - sr.top).toFixed(1)}px) scale(${(nr.width / sr.width).toFixed(4)})`;
+    I.classList.add("out");
+    await sleep(skip ? 450 : 1250);                                              // the logo lands on the navbar logo
+    L.style.opacity = "0"; setTimeout(() => L.remove(), 500);
+    I.remove();
+    EV.forEach((ev) => removeEventListener(ev, onSkip, { capture: true }));
+    root.style.overflow = "";
+    return { nr, L };
+  }
+
+  preloadVideos();
+  if (reduceMotion || !$("#intro")) { finish(); return; }
+  playIntro().then(finish, finish);
+})();
+
+/* ---------- colour grade per section (see GRADES in the styles) ---------- */
+(() => {
+  const root = document.documentElement, nameEl = document.getElementById("lutName");
+  const grades = {               // section id : [grade, name shown in the LUT chip]
+    top:         ["teal-orange", "Teal & Orange"],
+    services:    ["arctic",      "Arctic"],
+    projects:    ["neon-noir",   "Neon Noir"],
+    reviews:     ["golden-hour", "Golden Hour"],
+    contact:     ["bleach",      "Bleach Bypass"],
+    pricingView: ["teal-orange", "Teal & Orange"]
+  };
+  let current = "";
+  function setGrade(id) {
+    const g = grades[id]; if (!g || g[0] + g[1] === current) return;
+    current = g[0] + g[1];
+    root.dataset.grade = g[0];
+    if (nameEl) { nameEl.textContent = g[1]; nameEl.classList.remove("swap"); void nameEl.offsetWidth; nameEl.classList.add("swap"); }
+  }
+  setGrade("top");
+  const els = Object.keys(grades).map(id => document.getElementById(id)).filter(Boolean);
+  const io = new IntersectionObserver(entries => {
+    const vis = entries.filter(e => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+    if (vis) setGrade(vis.target.id);
+  }, { rootMargin: "-45% 0px -45% 0px", threshold: 0 });
+  els.forEach(el => io.observe(el));
+  // pricing is a separate view: re-grade when it opens / closes
+  const pv = document.getElementById("pricingView");
+  if (pv) new MutationObserver(() => setGrade(pv.hidden ? "top" : "pricingView")).observe(pv, { attributes: true, attributeFilter: ["hidden"] });
+})();
+</script>
+</body>
+</html>
